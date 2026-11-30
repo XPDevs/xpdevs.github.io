@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A short Christmas note from XPDevs, open from 1 to 30 December.">
+    <meta name="robots" content="noindex">
+    <title>A Christmas note | XPDevs</title>
+    <link rel="icon" href="logo/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/design.css">
+    <link rel="stylesheet" href="assets/css/christmas.css">
+    <script src="assets/js/seasonal.js"></script>
+</head>
+<body class="seasonal-page">
+<nav class="topbar">
+    <div class="topbar-brand">
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+        </button>
+        <a href="index.html">
+            <img src="logo/XPDevs_horizontal_typeography_logo.png" alt="XPDevs" style="width: 92px; height: 52px;">
+        </a>
+    </div>
+    <div class="topbar-center">
+        <a href="index.html#about" class="topbar-link">About Us</a>
+        <a href="index.html#sneak-peek" class="topbar-link">Preview</a>
+        <a href="download/OS-downloader.html" class="topbar-link">Download</a>
+        <div class="dropdown">
+            <a href="#" class="topbar-link" style="cursor:default;">Search ▾</a>
+            <div class="dropdown-content">
+                <a href="Gateway.html">Gateway</a>
+                <a href="OFL.html">OFL</a>
+            </div>
+        </div>
+        <a href="Doors.html" class="topbar-link">DoorsOS</a>
+        <a href="ExamOS.html" class="topbar-link">ExamOS</a>
+        <a href="AI.html" class="topbar-link">AI</a>
+        <a href="rules.html" class="topbar-link">Rules</a>
+        <a href="beta.html" class="topbar-link">Beta</a>
+        <a href="kernel.html" class="topbar-link">Kernel</a>
+        <a href="feedback.html" class="topbar-link">Feedback</a>
+        <a href="contribute.html" class="topbar-link">Contribute</a>
+    </div>
+    <div class="topbar-actions">
+        <a href="account/signin.html">
+            <img src="images/account/user-icon.png" alt="Sign In" style="height: 20px; width: 20px; opacity: 0.8;">
+        </a>
+    </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+    <ul>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="index.html#sneak-peek">Preview</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="Doors.html">DoorsOS</a></li>
+        <li><a href="ExamOS.html">ExamOS</a></li>
+        <li><a href="AI.html">AI</a></li>
+        <li><a href="rules.html">Rules</a></li>
+        <li><a href="beta.html">Beta</a></li>
+        <li><a href="kernel.html">Kernel</a></li>
+        <li><a href="Gateway.html">Gateway</a></li>
+        <li><a href="OFL.html">OFL</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a href="download/OS-downloader.html">Downloads</a></li>
+        <li><a href="contribute.html">Contribute</a></li>
+    </ul>
+</div>
+
+<main>
+    <section class="hero-center">
+        <p class="seasonal-eyebrow">Seasonal</p>
+        <h1>A Christmas note from XPDevs</h1>
+        <p class="seasonal-lede">This page opens on 1 December and closes at the end of 30 December. Outside of those dates it stays locked.</p>
+    </section>
+
+    <section style="padding-top: 0;">
+        <div class="container">
+            <article class="card seasonal-card" id="christmasNote" hidden>
+                <p class="seasonal-greeting">Merry Christmas</p>
+                <p>Thanks for a busy year. Gateway got a proper local index, DoorsOS finally picked up a mouse cursor, and Genesis-AI is still learning as it goes. None of it is worth much without people actually using it, so thank you for that.</p>
+                <p>Have a proper break, eat too much, and come back in January. We will be here, still building things from scratch.</p>
+                <p class="seasonal-sign">— James and XPDevs</p>
+                <div class="seasonal-card-actions">
+                    <a class="btn" href="index.html">Back to XPDevs</a>
+                    <a class="btn btn-secondary" href="download/OS-downloader.html">Browse downloads</a>
+                </div>
+                <p class="seasonal-foot">This note stays open until the end of 30 December, then it goes back in the box until next year.</p>
+            </article>
+
+            <div class="card seasonal-card" id="christmasLocked" hidden>
+                <div class="seasonal-lock-art" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" focusable="false">
+                        <rect x="4.5" y="10.5" width="15" height="10" rx="2.5" stroke="currentColor" stroke-width="1.6"/>
+                        <path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                        <circle cx="12" cy="15.4" r="1.5" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h2>This note is time locked</h2>
+                <p>The Christmas note is only open from 1 to 30 December. It is written and waiting, it just is not readable yet.</p>
+                <p class="seasonal-lock-status" id="lockStatus"></p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="Doors.html">DoorsOS</a></li>
+                <li><a href="ExamOS.html">ExamOS</a></li>
+                <li><a href="AI.html">AI</a></li>
+                <li><a href="kernel.html">Our Kernel</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>Account</h3>
+            <ul>
+                <li><a href="account/signin.html">Sign Up</a></li>
+                <li><a href="beta.html">Beta Program</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="rules.html">Rules and EULA</a></li>
+                <li><a href="download/OS-downloader.html">All Downloads</a></li>
+                <li><a href="contribute.html">Contribute</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>About XPDevs</h3>
+            <ul>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="https://github.com/XPDevs">GitHub</a></li>
+                <li><a href="mailto:xpdevs.github.io.com@gmail.com">Support</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="footer-legal">
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <span>Copyright &copy; 2026 XPDevs. All rights reserved.</span>
+                <ul class="legal-links">
+                    <li><a href="rules.html">Privacy Policy</a></li>
+                    <li><a href="rules.html">Terms of Use</a></li>
+                    <li><a href="rules.html">Legal</a></li>
+                    <li><a href="sitemap.xml">Site Map</a></li>
+                </ul>
+            </div>
+            <span>🇬🇧 Based in the United Kingdom</span>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/scripts.js"></script>
+<script>
+    (function () {
+        var note = document.getElementById('christmasNote');
+        var locked = document.getElementById('christmasLocked');
+        var statusLine = document.getElementById('lockStatus');
+        var season = window.XPDevsSeason;
+        var monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
+            'August', 'September', 'October', 'November', 'December'];
+
+        function dayCount(ms) {
+            return Math.ceil(ms / 86400000);
+        }
+
+        if (!season || !season.active) {
+            locked.hidden = false;
+            if (season) {
+                var days = dayCount(season.nextStart - new Date());
+                var opens = season.nextStart.getDate() + ' ' + monthNames[season.nextStart.getMonth()] +
+                    ' ' + season.nextStart.getFullYear();
+                statusLine.innerHTML = days > 1
+                    ? 'Locked for another <strong>' + days + ' days</strong>. Opens on ' + opens + '.'
+                    : 'Opens <strong>tomorrow</strong>, ' + opens + '.';
+            } else {
+                statusLine.textContent = 'Opens on 1 December.';
+            }
+            return;
+        }
+
+        note.hidden = false;
+        document.title = 'Merry Christmas from XPDevs';
+    })();
+</script>
+</body>
+</html>
