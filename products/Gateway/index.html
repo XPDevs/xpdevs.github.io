@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="/assets/images/logo/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/assets/images/logo/apple-touch-icon.png">
+    <meta name="description" content="Gateway Search by XPDevs - a fast, private, multi-source search engine with a bundled local web index, Quick Wiki answers and hybrid BM25 ranking.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XPDevs - Gateway Search</title>
+    <link rel="canonical" href="https://xpdevs.github.io/products/Gateway/">
+    <link rel="stylesheet" href="/assets/css/design.css">
+    
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="topbar" aria-label="Primary">
+    <a class="topbar-brand" href="/">
+      <img src="/assets/images/logo/XPDevs.png" alt="" width="44" height="44">
+      <span>XPDevs</span>
+    </a>
+
+    <div class="topbar-center">
+      <div class="dropdown">
+        <button class="topbar-link dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="productsMenu">Products <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <div class="dropdown-content" id="productsMenu" role="menu">
+          <a href="/products/Doors/" role="menuitem"><strong>DoorsOS</strong><span>Simple desktop operating system</span></a>
+          <a href="/products/Gateway/" role="menuitem"><strong>Gateway Search</strong><span>Private search engine</span></a>
+          <a href="/products/AI/" role="menuitem"><strong>Genesis AI</strong><span>AI assistant</span></a>
+          <a href="/products/WebForge/" role="menuitem"><strong>WebForge</strong><span>Visual website builder</span></a>
+          <a href="/products/OFL/" role="menuitem"><strong>Open Fast Lookup</strong><span>Fast reference lookups</span></a>
+          <a href="https://xpdevs.github.io/CastOS/" role="menuitem"><strong>CastOS</strong><span>Open-source streaming alternative</span></a>
+          <a href="https://github.com/XPDevs/XPDevs-Music" role="menuitem"><strong>XPDevs Music</strong><span>Android player for the Internet Archive</span></a>
+          <a href="https://xpdevs.github.io/XPDevs-Video/" role="menuitem"><strong>XPDevs Video</strong><span>Internet Archive film and audio front end</span></a>
+          <a href="/#more-projects" role="menuitem"><strong>More projects</strong><span>Other tools and apps on GitHub</span></a>
+        </div>
+      </div>
+      <a class="topbar-link" href="/docs/kernel/">Kernel</a>
+      <a class="topbar-link" href="/community/beta/">Beta</a>
+      <a class="topbar-link" href="/community/contribute/">Contribute</a>
+      <div class="dropdown">
+        <button class="topbar-link dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="resourcesMenu">Resources <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <div class="dropdown-content" id="resourcesMenu" role="menu">
+          <a href="/about/" role="menuitem"><strong>About XPDevs</strong><span>Who we are and what we make</span></a>
+          <a href="/community/feedback/" role="menuitem"><strong>Feedback</strong><span>Report a bug or share an idea</span></a>
+          <a href="/docs/ErrorCodes/" role="menuitem"><strong>Error reference</strong><span>Code meanings and fixes</span></a>
+          <a href="/legal/rules/" role="menuitem"><strong>Rules and policies</strong><span>Terms, privacy and legal</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <a class="icon-btn" href="https://github.com/XPDevs" aria-label="XPDevs on GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+      <a class="btn-primary btn-sm" href="/download/OS-downloader/" data-download>Download</a>
+      <button class="hamburger" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+  <div class="mobile-nav" id="mobileNav" aria-label="Site navigation">
+    <div class="drawer-head">
+      <a class="topbar-brand" href="/">
+        <img src="/assets/images/logo/XPDevs.png" alt="" width="44" height="44">
+        <span>XPDevs</span>
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+    <p class="drawer-group">Products</p>
+    <ul class="drawer-list">
+      <li><a href="/products/Doors/">DoorsOS</a></li>
+      <li><a href="/products/Gateway/">Gateway Search</a></li>
+      <li><a href="/products/AI/">Genesis AI</a></li>
+      <li><a href="/products/WebForge/">WebForge</a></li>
+      <li><a href="/products/OFL/">Open Fast Lookup</a></li>
+      <li><a href="https://xpdevs.github.io/CastOS/">CastOS</a></li>
+      <li><a href="https://github.com/XPDevs/XPDevs-Music">XPDevs Music</a></li>
+      <li><a href="https://xpdevs.github.io/XPDevs-Video/">XPDevs Video</a></li>
+    </ul>
+    <p class="drawer-group">Explore</p>
+    <ul class="drawer-list">
+      <li><a href="/">Home</a></li>
+      <li><a href="/download/OS-downloader/">Downloads</a></li>
+      <li><a href="/docs/kernel/">Kernel</a></li>
+      <li><a href="/community/beta/">Beta program</a></li>
+      <li><a href="/community/contribute/">Contribute</a></li>
+      <li><a href="/community/feedback/">Feedback</a></li>
+      <li><a href="/docs/ErrorCodes/">Error reference</a></li>
+    </ul>
+    <p class="drawer-group">More</p>
+    <ul class="drawer-list">
+      <li><a href="/#more-projects">More projects</a></li>
+      <li><a href="/about/">About XPDevs</a></li>
+      <li><a href="/legal/rules/">Rules and policies</a></li>
+      <li><a href="https://github.com/XPDevs">GitHub</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a class="btn-primary" href="/download/OS-downloader/" data-download>Download</a>
+    </div>
+  </div>
+
+  
+  <main id="main">
+
+
+<header class="page-hero">
+    <h1>Gateway Search</h1>
+    <p>
+        A fast, private, multi-source search engine made from scratch.
+    </p>
+    <div class="hero-ctas">
+        <a href="https://xpdevs.github.io/gateway/" class="btn">Open Gateway</a>
+        <a href="https://github.com/XPDevs/gateway" class="btn btn-secondary">View on GitHub</a>
+    </div>
+</header>
+
+<div class="container" style="padding-bottom: var(--space-7);">
+
+    <div class="content-block">
+        <h2>A search engine built from scratch</h2>
+        <p>Gateway is a fast, private, multi-source search engine by <a href="https://xpdevs.github.io">XPDevs</a>. It searches a bundled local web index of 50,619 real websites across 50,619 domains, plus live Wikipedia and Wikidata open data, with no API keys, no build step, and no generative AI.</p>
+        <p>Live behaviour: main results paint from the local index first (typically milliseconds), while Quick Wiki, spell-check and web enrichment resolve asynchronously afterwards.</p>
+        <p>Your searches are recorded to a local-only <a href="https://xpdevs.github.io/gateway/history/">search history</a> you can replay, filter, switch off or delete. It never leaves the browser and never affects ranking.</p>
+        <div class="badge-row">
+            <span class="badge badge-neutral">50,619 indexed websites</span>
+            <span class="badge badge-neutral">No API keys</span>
+            <span class="badge badge-neutral">No build step</span>
+            <span class="badge badge-neutral">No generative AI</span>
+            <span class="badge badge-neutral">25-language UI</span>
+            <span class="badge badge-neutral">Dark mode</span>
+        </div>
+    </div>
+
+    <div class="content-block">
+        <h2>Screenshots</h2>
+        <p>The screenshots below are taken directly from the <a href="https://github.com/XPDevs/gateway">XPDevs/gateway</a> repository.</p>
+
+        <h3>Homepage</h3>
+        <div class="shot">
+            <img src="/assets/images/Gateway/homepage_example.png" alt="Gateway Search homepage" width="1920" height="1080" />
+            <figcaption>Clean, minimal interface with instant local search.</figcaption>
+        </div>
+
+        <h3 style="margin-top: var(--space-7);">Search results</h3>
+        <div class="shot">
+            <img src="/assets/images/Gateway/search_results_example.png" alt="Gateway Search results for Costa Coffee" width="1920" height="1080" />
+            <figcaption>Results for &ldquo;Costa Coffee&rdquo;, featuring the Quick Wiki box, result stats and favicons.</figcaption>
+        </div>
+    </div>
+
+    <div class="content-block">
+        <h2>Features</h2>
+        <div class="feature-grid">
+
+            <div class="card card-body">
+                <h3>Instant main results</h3>
+                <p>Two-stage search: Stage 1 renders <code>gatewaySearchLocal()</code> (local IndexedDB/memory index only, no network) inside <code>requestAnimationFrame</code>; Stage 2 enriches with <code>gatewayCrawl()</code> without replacing the visible list. Result stats show measured time, e.g. <em>120 ranked results (0.03 seconds)</em>. Uses <code>content-visibility: auto</code>, 20-per-page pagination, memory + <code>localStorage</code> + IndexedDB caches and request dedup.</p>
+            </div>
+
+            <div class="card card-body">
+                <h3>Quick Wiki</h3>
+                <p>Deterministic answers from Wikipedia extracts plus Wikidata claims (<code>P577</code>, <code>P571</code>, <code>P36</code>, <code>P1082</code>&hellip;) with date-intent parsing and never generative AI. It renders after the main list behind a skeleton placeholder, and failures show no box at all without touching results. Can be disabled entirely via Settings.</p>
+            </div>
+
+            <div class="card card-body">
+                <h3>XPDevs profile</h3>
+                <p>Searching <code>XPDevs</code>, or any query containing the token (<code>xpdevs</code>, <code>xp dev</code>, <code>xp-dev</code>, <code>xpdev</code>, <code>gateway search</code>), is answered entirely from a local deterministic profile with no network call. It pins the official site, the GitHub organisation, Gateway and all 59 public repositories above every ranked result.</p>
+            </div>
+
+            <div class="card card-body">
+                <h3>Favicons on every URL</h3>
+                <p>Each result row and each Quick Wiki source link shows a favicon: Google S2 primary, DuckDuckGo <code>icons.duckduckgo.com</code> fallback, letter-avatar final fallback, so no row is icon-less. Images load lazily and asynchronously.</p>
+            </div>
+
+            <div class="card card-body">
+                <h3>Unique descriptions</h3>
+                <p>All 50,619 <code>index.json</code> descriptions are unique (verified 50,619 / 50,619), as are all 50,619 URLs. Every entry is a real website, one per domain, sourced from Wikidata and confirmed to answer over HTTP at build time.</p>
+            </div>
+
+            <div class="card card-body">
+                <h3>Local search history</h3>
+                <p>Every search is recorded to <code>localStorage</code> under <code>gw-history</code> as <code>{q, t, n, ms}</code>, newest first, capped at 200 entries. Grouped by day, filterable, replayable, deletable and exportable as JSON. Nothing is uploaded, never attached to a search, and never used for ranking.</p>
+            </div>
+
+            <div class="card card-body">
+                <h3>BM25 hybrid ranking</h3>
+                <p>IDF with additive smoothing, <code>IDF^1.5</code> term weighting, Okapi BM25 and a static authority prior. See Ranking below for the full formula.</p>
+            </div>
+
+            <div class="card card-body">
+                <h3>Plus</h3>
+                <p>25-language UI, dark mode, autocomplete (<code>getSuggestions</code>), <em>Did you mean?</em> spell-check, <em>I'm Feeling Lucky</em>, uploadable custom index, safe-domain filtering and tracking-param stripping.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="content-block">
+        <h2>Project structure</h2>
+        <pre class="code-block"><code>gateway-main/
+├── index.html       # Home + results UI, settings modal
+├── ui.css           # Theme, results, Quick Wiki, favicon, responsive styles
+├── main.js          # UI, staged search orchestration, rendering
+├── crawl.js         # Index engine, Wikipedia/Wikidata fetchers, ranking, caches
+├── index/
+│   ├── index.json       # Bundled local index: [{t, u, d, s}] - 50,619 unique-description entries
+│   └── index-meta.json  # Index version + entry count (cache-busting)
+├── about/ advertising/ business/ how-search-works/ history/ privacy/ terms/  # Static pages
+├── favicon.ico
+└── 404.html</code></pre>
+    </div>
+
+    <div class="content-block">
+        <h2>Setup</h2>
+        <p>No build, no dependencies. Any static server works:</p>
+        <pre class="code-block"><code>cd gateway-main
+python3 -m http.server 8000
+# open http://localhost:8000/</code></pre>
+        <p style="margin-top: var(--space-4);">Or <code>npx serve .</code>, GitHub Pages, Nginx, etc. Use <code>http(s)://</code>, not <code>file://</code> (fetch and IndexedDB require it).</p>
+        <p style="margin-top: var(--space-4);">Custom index (optional): Settings &rarr; Upload Index &rarr; select a JSON array of <code>{t, u, d, s}</code>. It is validated, persisted to IndexedDB and versioned, so old caches are invalidated. Settings (gear icon) also cover language, dark mode, Quick Wiki on/off (persisted as <code>gw-quickwiki</code>, default on) and index upload.</p>
+    </div>
+
+    <div class="content-block">
+        <h2>Architecture</h2>
+        <pre class="code-block"><code>User query
+  ├─ Stage 1 (sync-fast): gatewaySearchLocal() → prepared normalised index → score → _boostXpdevs → paint (rAF) + timing
+  ├─ Stage 2a (async): gatewayCrawl() → local + Wikipedia search + official URLs + extlinks → merge new URLs only, re-sort, update count
+  ├─ Stage 2b (async, lazy): gatewayQuickWiki() → parse intent → wiki search → best-page match → Wikidata claims → image → renderQuickWiki()
+  └─ Stage 2c (async): gatewaySpellCheck() → renderDidYouMean()</code></pre>
+        <h3 style="margin-top: var(--space-7);">Key modules</h3>
+        <ul>
+            <li><strong>crawl.js</strong>: <code>_normalize</code>, <code>_prepareIndex</code> (term frequencies, document frequency, <code>avgdl</code>, authority), <code>searchIndex</code>, <code>gatewaySearchLocal</code>, <code>gatewayCrawl</code>, <code>_searchWikipedia</code>, <code>_wikidataClaims</code>, <code>quickWiki</code>, <code>getSuggestions</code>, <code>spellCheck</code>, <code>_dedupeAndRank</code>, <code>isSafeResult</code>, <code>cleanTracking</code>, plus a tiered cache (memory &rarr; <code>localStorage</code> <code>gw_v6_</code> &rarr; IndexedDB <code>GatewayIndex</code>). Introspection: <code>gatewayRankDebug(query)</code> and <code>gatewayAuthorityScore(domain)</code>.</li>
+            <li><strong>main.js</strong>: <code>performSearch</code> (staged), <code>_gwRender</code> (stats with seconds + <code>renderDidYouMean</code> + <code>renderQuickWiki</code> + paginated <code>renderItem</code>), <code>_faviconHtml</code> (S2 &rarr; DDG &rarr; letter), <code>_answerLinkHtml</code>, translations (25 locales), dark mode and autocomplete wiring.</li>
+        </ul>
+    </div>
+
+    <div class="content-block">
+        <h2>Ranking</h2>
+        <p>Every result (bundled index, live Wikipedia, official sites, cited web links) is scored with one hybrid function, so all sources compete on identical terms.</p>
+        <pre class="code-block"><code>FinalScore = (BM25_Score * 0.8) + (Authority_Score * 0.2)</code></pre>
+        <ol style="margin-top: var(--space-4);">
+            <li><strong>IDF with additive smoothing</strong>: <code>IDF(q_i) = ln(1 + (N - n(q_i) + 0.5) / (n(q_i) + 0.5))</code>, where <code>N = 20,000,000,000</code> (web-corpus scale, <code>RANK_CORPUS_SIZE</code>; override with <code>window.GATEWAY_RANK_CORPUS</code>) and <code>n(q_i)</code> is document frequency, counted at index load.</li>
+            <li><strong>Dynamic query term weighting</strong>: <code>W(q_i) = IDF(q_i) ^ 1.5</code>, so rare entities are boosted and common terms are damped.</li>
+            <li><strong>Okapi BM25</strong>: <code>BM25(D, Q) = Σ W(q_i) · (f(q_i,D) · (k1 + 1)) / (f(q_i,D) + k1 · (1 - b + b · (|D| / avgdl)))</code>, with <code>k1 = 1.2</code> and <code>b = 0.75</code>. Documents are <code>title + description</code>; <code>|D|</code> is the word count; <code>avgdl</code> is the mean across the whole index (12.73 words for the bundled set: 548,586 tokens over 50,619 documents, 79,765 distinct terms).</li>
+            <li><strong>Authority</strong>: a pre-calculated static float in <code>[0.0, 10.0]</code>, PageRank-style, resolved per domain: exact table &rarr; parent-domain walk (<code>en.wikipedia.org</code> &rarr; <code>wikipedia.org</code>) &rarr; public-sector/academic host shapes (<code>.gov</code>, <code>gov.uk</code>, <code>.edu</code>, <code>ac.uk</code>, &hellip;) &rarr; deterministic 2.0&ndash;6.0 hash band for everything else. It never varies with the query, and an index entry may ship its own value in <code>a</code>, which always wins.</li>
+        </ol>
+        <p style="margin-top: var(--space-4);">Since authority contributes at most 2.0 points, relevance dominates and authority only breaks ties, which is the intended 80/20 split.</p>
+
+        <h3 style="margin-top: var(--space-7);">Tokenisation</h3>
+        <p>Query terms are stopword-filtered; single digits are kept (<code>PlayStation 5</code>, <code>World War 2</code>) while lone letters are dropped. Document text keeps every token, so stopwords still count toward <code>f</code> and <code>|D|</code>. Matching is whole-token, not substring.</p>
+
+        <h3 style="margin-top: var(--space-7);">Verification</h3>
+        <p>IDF, <code>W</code>, BM25 and <code>FinalScore</code> were re-derived from the raw index for 150+ results across 6 queries with a maximum drift of <code>0.0</code>. Corpus statistics (<code>avgdl</code> = 12.7286, vocabulary = 79,765) also match an independent count.</p>
+    </div>
+
+    <div class="content-block">
+        <h2>Performance notes</h2>
+        <ul>
+            <li>First paint never awaits network, so network failures cannot blank results.</li>
+            <li><code>MAX_INDEX_RESULTS = 120</code>, <code>MAX_RESULTS = 100</code>, <code>PER_PAGE = 20</code>. Each search walks only the documents its query terms actually match in a prebuilt inverted index.</li>
+            <li>Warm search averages ~3 ms over 50,619 documents (median 2.6 ms, p95 21.1 ms across 600 timed <code>gatewaySearchLocal()</code> calls). The one-time index preparation costs ~1.3 s and is cached in memory.</li>
+            <li>To verify: search anything and read <code>result-stats</code>, for example <em>(0.04 seconds)</em>, and compare against Google's typical 0.3&ndash;0.6 s SERP time.</li>
+        </ul>
+    </div>
+
+    <div class="content-block">
+        <h2>Data notes</h2>
+        <p><code>index/index.json</code> format: <code>t</code> title, <code>u</code> URL (tracking params stripped), <code>d</code> unique description, <code>s</code> normalised domain, and optional <code>a</code> pre-calculated authority (0.0&ndash;10.0, falling back to the domain table when absent).</p>
+        <p style="margin-top: var(--space-4);">Regeneration check:</p>
+        <pre class="code-block"><code>python3 -c "import json; d=json.load(open('index/index.json')); print(len(d), len(set(x['d'] for x in d)))"
+# → 50000 50000</code></pre>
+        <p style="margin-top: var(--space-4);"><strong>Local keys written by the browser</strong> (all removable via site data): <code>gw-lang</code>, <code>gw-dark</code>, <code>gw-quickwiki</code> (preferences); <code>gw_v6_*</code> (10-minute search cache, max 30 keys); <code>gw-history</code> and <code>gw-history-optout</code> (search history, max 200 entries). Nothing else is persisted, and none of it is ever transmitted.</p>
+    </div>
+
+    <div class="content-block">
+        <h2>Security &amp; privacy</h2>
+        <ul>
+            <li>Dangerous domains, private-IP hostnames, non-http(s) URLs and malware-keyword hits are filtered via <code>isSafeDomain</code> / <code>isSafeResult</code> / <code>_safeHref</code>.</li>
+            <li>Tracking params (<code>utm_*</code>, <code>fbclid</code>, <code>gclid</code>, &hellip;) and hashes are stripped.</li>
+            <li>No third-party analytics. Favicon and image loads are the only external requests besides the Wikipedia and Wikidata APIs.</li>
+        </ul>
+    </div>
+
+    <div class="content-block">
+        <h2>Repository details</h2>
+        <table class="data-table">
+            <tr><th>Repository</th><td><a href="https://github.com/XPDevs/gateway">github.com/XPDevs/gateway</a></td></tr>
+            <tr><th>Live site</th><td><a href="https://xpdevs.github.io/gateway/">xpdevs.github.io/gateway/</a></td></tr>
+            <tr><th>Description</th><td>A small search engine made from scratch</td></tr>
+            <tr><th>Language</th><td>JavaScript, HTML and CSS, with no build step and no dependencies</td></tr>
+            <tr><th>Index size</th><td>50,619 entries &middot; version 2026-09-29-gateway-index-v6-50000-verified</td></tr>
+            <tr><th>Documentation</th><td><a href="https://github.com/XPDevs/gateway/blob/main/README.md">README</a> &middot; <a href="https://xpdevs.github.io/gateway/how-search-works/">How search works</a> &middot; <a href="https://xpdevs.github.io/gateway/about/">About</a> &middot; <a href="https://xpdevs.github.io/gateway/privacy/">Privacy</a> &middot; <a href="https://xpdevs.github.io/gateway/terms/">Terms</a></td></tr>
+        </table>
+    </div>
+
+    <div class="content-block">
+        <h3>Contact Us</h3>
+        <p class="contact-info">For more information about Gateway or to discuss how our technology can support your needs, please contact us at <a href="mailto:xpdevs.github.io.com@gmail.com">xpdevs.github.io.com@gmail.com</a>.</p>
+    </div>
+</div>
+
+</main>
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a class="topbar-brand" href="/">
+            <img src="/assets/images/logo/XPDevs.png" alt="" width="44" height="44">
+            <span>XPDevs</span>
+          </a>
+          <p>We build practical software for people who value clear tools and honest limits. DoorsOS, Gateway, Genesis AI and WebForge are made in the United Kingdom.</p>
+          <div class="footer-social">
+            <a class="icon-btn" href="https://www.youtube.com/@XPDevs" aria-label="XPDevs on YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a class="icon-btn" href="https://www.instagram.com/xpdevs_official/" aria-label="XPDevs on Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Projects</h4>
+          <ul>
+            <li><a href="/products/Doors/">DoorsOS</a></li>
+            <li><a href="/products/Gateway/">Gateway Search</a></li>
+            <li><a href="/products/AI/">Genesis AI</a></li>
+            <li><a href="/products/WebForge/">WebForge</a></li>
+            <li><a href="/products/OFL/">Open Fast Lookup</a></li>
+            <li><a href="https://xpdevs.github.io/CastOS/">CastOS</a></li>
+            <li><a href="https://github.com/XPDevs/XPDevs-Music">XPDevs Music</a></li>
+            <li><a href="https://xpdevs.github.io/XPDevs-Video/">XPDevs Video</a></li>
+            <li><a href="/#more-projects">More projects</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/download/OS-downloader/">Downloads</a></li>
+            <li><a href="/docs/kernel/">Kernel</a></li>
+            <li><a href="/community/beta/">Beta program</a></li>
+            <li><a href="/community/contribute/">Contribute</a></li>
+            <li><a href="/docs/ErrorCodes/">Error reference</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="/community/feedback/">Feedback</a></li>
+            <li><a href="mailto:xpdevs.github.io.com@gmail.com">Email support</a></li>
+            <li><a href="https://github.com/XPDevs">GitHub</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/legal/notice/">Legal notice</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 XPDevs. All rights reserved.</span>
+        <div class="legal-links">
+          <a href="/legal/terms/">Terms</a>
+          <a href="/legal/privacy/">Privacy</a>
+          <a href="/legal/rules/">Rules</a>
+          <a href="/sitemap.xml">Site map</a>
+        </div>
+        <span>Based in the United Kingdom</span>
+      </div>
+    </div>
+  </footer>
+<script src="/assets/js/scripts.js"></script>
+</body>
+</html>

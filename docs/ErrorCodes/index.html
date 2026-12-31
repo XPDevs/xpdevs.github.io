@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="/assets/images/logo/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="/assets/images/logo/apple-touch-icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexShell Error Reference | XPDevs</title>
+    <meta name="description" content="Search and resolve NexShell kernel error codes used by DoorsOS.">
+    <link rel="canonical" href="https://xpdevs.github.io/docs/ErrorCodes/">
+    <link rel="stylesheet" href="/assets/css/design.css">
+    <style>
+        .search-wrapper { max-width: 600px; margin: 0 auto var(--space-7); position: relative; }
+        .search-input { width: 100%; padding: var(--space-4) var(--space-5) var(--space-4) var(--space-8); font-size: 16px; font-family: var(--font); border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--bg); color: var(--text); outline: none; box-shadow: var(--shadow-card); box-sizing: border-box; }
+        .search-input:focus { border-color: var(--border-interactive); box-shadow: var(--focus-ring); }
+        .search-icon { position: absolute; left: var(--space-4); top: 50%; transform: translateY(-50%); color: var(--text-muted); width: 20px; height: 20px; }
+        .results-grid { display: grid; gap: var(--space-5); padding-bottom: var(--space-7); }
+        .error-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-4xl); padding: var(--space-6); box-shadow: var(--shadow-card); transition: box-shadow 0.2s ease, transform 0.2s ease; cursor: pointer; }
+        .error-card:hover { box-shadow: var(--shadow-elevated); transform: translateY(-2px); }
+        .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); margin-bottom: var(--space-4); }
+        .error-badge { display: inline-block; background: var(--surface-sunken); color: var(--text); padding: var(--space-1) var(--space-3); border-radius: var(--radius-md); font-family: var(--font-mono); font-size: 12px; font-weight: 500; }
+        .card-title { font-size: 1.5rem; font-weight: 700; margin: var(--space-3) 0 var(--space-2); }
+        .card-desc { color: var(--text); font-size: 16px; line-height: 1.6; margin-bottom: var(--space-4); }
+        .card-action { display: flex; gap: var(--space-3); align-items: flex-start; padding: var(--space-4); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--surface-sunken); }
+        .action-icon { color: var(--primary); font-size: 1.2rem; line-height: 1.4; }
+        .action-text { font-size: 14px; color: var(--text-muted); }
+        .detail-view { display: none; padding-top: var(--space-5); padding-bottom: var(--space-7); }
+        .back-link { display: inline-flex; align-items: center; font-size: 14px; font-weight: 500; margin-bottom: var(--space-7); cursor: pointer; color: var(--link); }
+        .detail-header { text-align: center; max-width: 720px; margin: 0 auto var(--space-7); }
+        .detail-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-4xl); padding: var(--space-6); margin-bottom: var(--space-5); }
+        .tech-card { background: var(--surface-sunken); }
+        .console-output { font-family: var(--font-mono); font-size: 14px; line-height: 1.6; color: var(--text); white-space: pre-wrap; background: var(--bg); border: 1px solid var(--border); padding: var(--space-5); border-radius: var(--radius-xl); margin-top: var(--space-4); }
+        .no-results { text-align: center; color: var(--text-muted); padding: var(--space-7); display: none; }
+        @media (max-width: 768px) { .error-card, .detail-card { padding: var(--space-5); } .console-output { padding: var(--space-4); font-size: 12px; } }
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="topbar" aria-label="Primary">
+    <a class="topbar-brand" href="/">
+      <img src="/assets/images/logo/XPDevs.png" alt="" width="44" height="44">
+      <span>XPDevs</span>
+    </a>
+
+    <div class="topbar-center">
+      <div class="dropdown">
+        <button class="topbar-link dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="productsMenu">Products <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <div class="dropdown-content" id="productsMenu" role="menu">
+          <a href="/products/Doors/" role="menuitem"><strong>DoorsOS</strong><span>Simple desktop operating system</span></a>
+          <a href="/products/Gateway/" role="menuitem"><strong>Gateway Search</strong><span>Private search engine</span></a>
+          <a href="/products/AI/" role="menuitem"><strong>Genesis AI</strong><span>AI assistant</span></a>
+          <a href="/products/WebForge/" role="menuitem"><strong>WebForge</strong><span>Visual website builder</span></a>
+          <a href="/products/OFL/" role="menuitem"><strong>Open Fast Lookup</strong><span>Fast reference lookups</span></a>
+          <a href="https://xpdevs.github.io/CastOS/" role="menuitem"><strong>CastOS</strong><span>Open-source streaming alternative</span></a>
+          <a href="https://github.com/XPDevs/XPDevs-Music" role="menuitem"><strong>XPDevs Music</strong><span>Android player for the Internet Archive</span></a>
+          <a href="https://xpdevs.github.io/XPDevs-Video/" role="menuitem"><strong>XPDevs Video</strong><span>Internet Archive film and audio front end</span></a>
+          <a href="/#more-projects" role="menuitem"><strong>More projects</strong><span>Other tools and apps on GitHub</span></a>
+        </div>
+      </div>
+      <a class="topbar-link" href="/docs/kernel/">Kernel</a>
+      <a class="topbar-link" href="/community/beta/">Beta</a>
+      <a class="topbar-link" href="/community/contribute/">Contribute</a>
+      <div class="dropdown">
+        <button class="topbar-link dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="resourcesMenu">Resources <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <div class="dropdown-content" id="resourcesMenu" role="menu">
+          <a href="/about/" role="menuitem"><strong>About XPDevs</strong><span>Who we are and what we make</span></a>
+          <a href="/community/feedback/" role="menuitem"><strong>Feedback</strong><span>Report a bug or share an idea</span></a>
+          <a href="/docs/ErrorCodes/" role="menuitem"><strong>Error reference</strong><span>Code meanings and fixes</span></a>
+          <a href="/legal/rules/" role="menuitem"><strong>Rules and policies</strong><span>Terms, privacy and legal</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <a class="icon-btn" href="https://github.com/XPDevs" aria-label="XPDevs on GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+      <a class="btn-primary btn-sm" href="/download/OS-downloader/" data-download>Download</a>
+      <button class="hamburger" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+  <div class="mobile-nav" id="mobileNav" aria-label="Site navigation">
+    <div class="drawer-head">
+      <a class="topbar-brand" href="/">
+        <img src="/assets/images/logo/XPDevs.png" alt="" width="44" height="44">
+        <span>XPDevs</span>
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+    <p class="drawer-group">Products</p>
+    <ul class="drawer-list">
+      <li><a href="/products/Doors/">DoorsOS</a></li>
+      <li><a href="/products/Gateway/">Gateway Search</a></li>
+      <li><a href="/products/AI/">Genesis AI</a></li>
+      <li><a href="/products/WebForge/">WebForge</a></li>
+      <li><a href="/products/OFL/">Open Fast Lookup</a></li>
+      <li><a href="https://xpdevs.github.io/CastOS/">CastOS</a></li>
+      <li><a href="https://github.com/XPDevs/XPDevs-Music">XPDevs Music</a></li>
+      <li><a href="https://xpdevs.github.io/XPDevs-Video/">XPDevs Video</a></li>
+    </ul>
+    <p class="drawer-group">Explore</p>
+    <ul class="drawer-list">
+      <li><a href="/">Home</a></li>
+      <li><a href="/download/OS-downloader/">Downloads</a></li>
+      <li><a href="/docs/kernel/">Kernel</a></li>
+      <li><a href="/community/beta/">Beta program</a></li>
+      <li><a href="/community/contribute/">Contribute</a></li>
+      <li><a href="/community/feedback/">Feedback</a></li>
+      <li><a href="/docs/ErrorCodes/">Error reference</a></li>
+    </ul>
+    <p class="drawer-group">More</p>
+    <ul class="drawer-list">
+      <li><a href="/#more-projects">More projects</a></li>
+      <li><a href="/about/">About XPDevs</a></li>
+      <li><a href="/legal/rules/">Rules and policies</a></li>
+      <li><a href="https://github.com/XPDevs">GitHub</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a class="btn-primary" href="/download/OS-downloader/" data-download>Download</a>
+    </div>
+  </div>
+
+  
+  <main id="main">
+
+
+    <!-- Hero -->
+    <header class="page-hero">
+        <p class="page-hero-eyebrow">Reference</p>
+        <h1>NexShell Error Reference</h1>
+        <p>Identify and resolve NexShell kernel events.</p>
+    </header>
+
+    <!-- Search -->
+    <div class="container">
+        <div class="search-wrapper">
+            <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input type="text" id="searchInput" class="search-input" placeholder="Search by code (e.g., 0x4E530000) or name...">
+        </div>
+
+        <div id="resultsGrid" class="results-grid">
+            <!-- Content injected via JS -->
+        </div>
+        <div id="noResults" class="no-results">
+            <p>No error codes found matching your search.</p>
+        </div>
+    </div>
+
+    <!-- Detail View -->
+    <div id="detailView" class="container detail-view">
+        <a onclick="closeDetail()" class="back-link">← Back to Search</a>
+        
+        <div class="detail-header">
+            <span id="detailCode" class="error-badge" style="font-size: 14px; padding: var(--space-2) var(--space-4);"></span>
+            <h1 id="detailTitle" style="margin-top: var(--space-5); margin-bottom: var(--space-3);"></h1>
+            <p id="detailSimple" style="font-size: 1.5rem; line-height: 1.4;"></p>
+        </div>
+
+        <div class="detail-card">
+            <h3>What you can do</h3>
+            <p id="detailAction" style="margin-top: var(--space-3);"></p>
+        </div>
+
+        <div class="detail-card tech-card">
+            <h3>Technical Information</h3>
+            <p>Advanced diagnostics for advanced users.</p>
+            <div class="console-output" id="detailAdvanced"></div>
+        </div>
+    </div>
+
+  <section class="cta-block-full">
+    <div class="container">
+      <h2>Still stuck?</h2>
+      <p>Tell us which error you saw, or read how to contribute.</p>
+      <div class="hero-ctas">
+        <a href="/community/feedback/" class="btn-primary btn-lg">Send feedback</a>
+        <a href="/community/contribute/" class="btn-secondary btn-lg">Contribute</a>
+      </div>
+    </div>
+  </section>
+    </main>
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a class="topbar-brand" href="/">
+            <img src="/assets/images/logo/XPDevs.png" alt="" width="44" height="44">
+            <span>XPDevs</span>
+          </a>
+          <p>We build practical software for people who value clear tools and honest limits. DoorsOS, Gateway, Genesis AI and WebForge are made in the United Kingdom.</p>
+          <div class="footer-social">
+            <a class="icon-btn" href="https://www.youtube.com/@XPDevs" aria-label="XPDevs on YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a class="icon-btn" href="https://www.instagram.com/xpdevs_official/" aria-label="XPDevs on Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Projects</h4>
+          <ul>
+            <li><a href="/products/Doors/">DoorsOS</a></li>
+            <li><a href="/products/Gateway/">Gateway Search</a></li>
+            <li><a href="/products/AI/">Genesis AI</a></li>
+            <li><a href="/products/WebForge/">WebForge</a></li>
+            <li><a href="/products/OFL/">Open Fast Lookup</a></li>
+            <li><a href="https://xpdevs.github.io/CastOS/">CastOS</a></li>
+            <li><a href="https://github.com/XPDevs/XPDevs-Music">XPDevs Music</a></li>
+            <li><a href="https://xpdevs.github.io/XPDevs-Video/">XPDevs Video</a></li>
+            <li><a href="/#more-projects">More projects</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/download/OS-downloader/">Downloads</a></li>
+            <li><a href="/docs/kernel/">Kernel</a></li>
+            <li><a href="/community/beta/">Beta program</a></li>
+            <li><a href="/community/contribute/">Contribute</a></li>
+            <li><a href="/docs/ErrorCodes/">Error reference</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="/community/feedback/">Feedback</a></li>
+            <li><a href="mailto:xpdevs.github.io.com@gmail.com">Email support</a></li>
+            <li><a href="https://github.com/XPDevs">GitHub</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/legal/notice/">Legal notice</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 XPDevs. All rights reserved.</span>
+        <div class="legal-links">
+          <a href="/legal/terms/">Terms</a>
+          <a href="/legal/privacy/">Privacy</a>
+          <a href="/legal/rules/">Rules</a>
+          <a href="/sitemap.xml">Site map</a>
+        </div>
+        <span>Based in the United Kingdom</span>
+      </div>
+    </div>
+  </footer>
+
+    <script src="/assets/js/scripts.js"></script>
+    <script>
+        const errorCodes = [
+            { code: "0x4E530000", id: 0, name: "Division by zero", simple: "The application attempted a calculation that isn't possible.", action: "Restart the application.", advanced: "Exception 0 (DE). The DIV or IDIV instruction was executed with a divisor of 0." },
+            { code: "0x4E530001", id: 1, name: "Debug exception", simple: "The system encountered a diagnostic checkpoint.", action: "If you are not a developer, restart your device.", advanced: "Exception 1 (DB). Reserved for hardware debug registers (DR0-DR7)." },
+            { code: "0x4E530002", id: 2, name: "Nonmaskable interrupt", simple: "A hardware component reported a critical error.", action: "Restart your computer. Check hardware if persistent.", advanced: "Interrupt 2 (NMI). Hardware interrupt that cannot be masked. Often indicates memory parity errors." },
+            { code: "0x4E530003", id: 3, name: "Breakpoint", simple: "The software paused for inspection.", action: "Restart the application.", advanced: "Exception 3 (BP). Caused by INT 3 instruction. Used for software debugging." },
+            { code: "0x4E530004", id: 4, name: "Overflow", simple: "A calculation result was too large to handle.", action: "Retry the operation.", advanced: "Exception 4 (OF). INTO instruction executed with Overflow Flag set." },
+            { code: "0x4E530005", id: 5, name: "Bounds check", simple: "The software tried to access data outside allowed limits.", action: "Restart the application.", advanced: "Exception 5 (BR). BOUND instruction detected operand outside specified range." },
+            { code: "0x4E530006", id: 6, name: "Invalid instruction", simple: "The processor received an unrecognizable command.", action: "Update or reinstall the application.", advanced: "Exception 6 (UD). Execution of invalid or undefined opcode." },
+            { code: "0x4E530007", id: 7, name: "Coprocessor error", simple: "There was an issue with the math processor.", action: "Restart your device.", advanced: "Exception 7 (NM). Device Not Available. FPU context switch or emulation issue." },
+            { code: "0x4E530008", id: 8, name: "Double fault", simple: "The system encountered a second error while handling the first.", action: "Restart required.", advanced: "Exception 8 (DF). Exception during exception handling. Often leads to shutdown." },
+            { code: "0x4E530009", id: 9, name: "Coprocessor overrun", simple: "The math processor was overwhelmed.", action: "Restart the application.", advanced: "Exception 9. Legacy 387 coprocessor segment overrun." },
+            { code: "0x4E53000A", id: 10, name: "Invalid task", simple: "The system tried to switch to an invalid task.", action: "Restart your computer.", advanced: "Exception 10 (TS). Invalid Task State Segment (TSS) during task switch." },
+            { code: "0x4E53000B", id: 11, name: "Segment not present", simple: "The system tried to access missing memory segments.", action: "Restart the application.", advanced: "Exception 11 (NP). Segment present bit is clear." },
+            { code: "0x4E53000C", id: 12, name: "Stack exception", simple: "The software ran out of working memory space.", action: "Close other apps and retry.", advanced: "Exception 12 (SS). Stack-Segment Fault. Stack limit violation." },
+            { code: "0x4E53000D", id: 13, name: "General protection fault", simple: "The software attempted a restricted action.", action: "Restart the application.", advanced: "Exception 13 (GP). General protection violation (e.g., privilege level mismatch)." },
+            { code: "0x4E53000E", id: 14, name: "Page fault", simple: "The system couldn't find required data in memory.", action: "Usually self-correcting. Restart if app crashes.", advanced: "Exception 14 (PF). Page not present or access violation in paging structure." },
+            { code: "0x4E53000F", id: 15, name: "Unknown", simple: "An unexpected error occurred.", action: "Restart your device.", advanced: "Exception 15. Reserved or unknown vector." },
+            { code: "0x4E530010", id: 16, name: "Coprocessor error", simple: "A floating-point calculation error occurred.", action: "Restart the application.", advanced: "Exception 16 (MF). x87 FPU Floating-Point Error." }
+        ];
+
+        const resultsGrid = document.getElementById('resultsGrid');
+        const searchInput = document.getElementById('searchInput');
+        const noResults = document.getElementById('noResults');
+        const detailView = document.getElementById('detailView');
+        const heroSection = document.querySelector('.page-hero');
+        const searchWrapper = document.querySelector('.search-wrapper');
+
+        function renderErrors(errors) {
+            resultsGrid.innerHTML = '';
+            if (errors.length === 0) {
+                noResults.style.display = 'block';
+                return;
+            }
+            noResults.style.display = 'none';
+
+            errors.forEach(error => {
+                const card = document.createElement('div');
+                card.className = 'error-card';
+                card.onclick = () => openDetail(error);
+                card.innerHTML = `
+                    <div class="card-header">
+                        <span class="error-badge">${error.code}</span>
+                        <span class="error-badge" style="background: transparent; color: var(--text-muted);">ID: ${error.id}</span>
+                    </div>
+                    <h2 class="card-title">${error.name}</h2>
+                    <p class="card-desc">${error.simple}</p>
+                    <div class="card-action">
+                        <span class="action-icon">ⓘ</span>
+                        <span class="action-text">${error.action}</span>
+                    </div>
+                `;
+                resultsGrid.appendChild(card);
+            });
+        }
+
+        function openDetail(error) {
+            // Populate Data
+            document.getElementById('detailCode').textContent = error.code;
+            document.getElementById('detailTitle').textContent = error.name;
+            document.getElementById('detailSimple').textContent = error.simple;
+            document.getElementById('detailAction').textContent = error.action;
+            
+            // Format Advanced Info
+            const techInfo = `The NexShell kernel architecture employs a sophisticated interrupt dispatch mechanism to handle processor exceptions and hardware events. When a ${error.name} event occurs, the Central Processing Unit (CPU) immediately suspends the current execution thread and triggers interrupt vector ${error.id}. This vector serves as a direct signal to the kernel's core interrupt subsystem, indicating that a critical system event has occurred which requires immediate supervisory intervention to maintain system stability and data integrity.
+
+Upon receiving the interrupt signal, the kernel consults its internal static dispatch table, which maps low-level hardware vectors to specific high-level exception handlers. This mapping process translates the raw hardware signal into the internal exception code ${error.code}, allowing the operating system to categorize the nature of the fault. This abstraction layer is crucial for distinguishing between routine hardware requests and critical processor faults, ensuring that the system applies the correct diagnostic logic to the specific type of error encountered.
+
+For faults involving memory access violations or segmentation errors, the kernel performs a deep-dive analysis of the processor's control registers. Specifically, it queries Control Register 2 (CR2) to identify the exact virtual address that triggered the fault. The memory management subsystem then cross-references this address against the valid stack and data segments allocated to the active process. This rigorous check determines whether the fault was caused by a legitimate resource request that can be paged in, or a violation of privilege levels that threatens the stability of the kernel itself.
+
+If the kernel determines that the error is unrecoverable and poses a risk to the system's operational integrity, it initiates a 'Kernel Panic' sequence. This is a protective measure designed to prevent data corruption by immediately halting all processing. Visually, this state is communicated to the user through the 'DoorsOS Panic Palette,' which switches the VGA console to a high-contrast red background with white text. Simultaneously, the system generates a comprehensive process dump, capturing the state of all registers and the stack at the exact moment of failure for post-mortem analysis.
+
+In the final stage of the error handling routine, the system enters a secure halt state. To ensure that no further instructions are executed which could propagate corrupted data to persistent storage, the kernel enters a tight polling loop. It continuously monitors the keyboard controller's I/O ports (specifically 0x64 and 0x60) waiting exclusively for a hardware reset command. This effectively freezes the machine in time, preserving the on-screen diagnostic information and the specific STOP code ${error.code} until the user manually initiates a reboot sequence.
+
+Technical Context:
+${error.advanced}`;
+            document.getElementById('detailAdvanced').textContent = techInfo;
+
+            // Switch Views
+            heroSection.style.display = 'none';
+            searchWrapper.style.display = 'none';
+            resultsGrid.style.display = 'none';
+            noResults.style.display = 'none';
+            detailView.style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+
+        function closeDetail() {
+            detailView.style.display = 'none';
+            heroSection.style.display = 'block';
+            searchWrapper.style.display = 'block';
+            resultsGrid.style.display = 'grid';
+            // Re-run filter to show correct state
+            filterErrors(searchInput.value);
+        }
+
+        function filterErrors(query) {
+            const lowerQuery = query.toLowerCase();
+            const filtered = errorCodes.filter(error => 
+                error.code.toLowerCase().includes(lowerQuery) || 
+                error.name.toLowerCase().includes(lowerQuery) ||
+                error.id.toString() === lowerQuery
+            );
+            renderErrors(filtered);
+        }
+
+        searchInput.addEventListener('input', (e) => {
+            filterErrors(e.target.value);
+        });
+
+        // Initial render
+        renderErrors(errorCodes);
+    </script>
+</body>
+</html>

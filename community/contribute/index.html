@@ -1,0 +1,2359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contribute to XPDevs. Browse the open source repositories you can help with: operating systems, kernels, compilers, networking frameworks, AI tools, and libraries. Open to everyone.">
+    <title>Contribute | XPDevs</title>
+    <link rel="canonical" href="https://xpdevs.github.io/community/contribute/">
+    <link rel="icon" href="/assets/images/logo/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="/assets/images/logo/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/css/design.css">
+    <style>
+        .contribute-intro {
+            max-width: 760px;
+            margin: 0 auto var(--space-7);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        main > section {
+            padding: var(--space-7) 0;
+        }
+
+        main > section > .container > h2 {
+            margin-bottom: var(--space-4);
+        }
+
+        .project-overview {
+            padding-top: 0;
+        }
+
+        .company-profile {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+            gap: var(--space-8);
+            align-items: center;
+            padding: var(--space-7);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-4xl);
+            background: var(--content-bg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .company-profile h2 {
+            margin: 0 0 var(--space-4);
+            font-size: 1.8rem;
+            line-height: 1.3;
+        }
+
+        .company-profile p {
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .company-facts {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: var(--space-2);
+        }
+
+        .company-fact {
+            min-width: 0;
+            padding: var(--space-4);
+            border-radius: var(--radius-lg);
+            background: var(--input-bg);
+        }
+
+        .company-fact strong,
+        .company-fact span {
+            display: block;
+        }
+
+        .company-fact strong {
+            margin-bottom: var(--space-2);
+            font-size: 12px;
+        }
+
+        .company-fact span {
+            color: var(--text-muted);
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .commitment-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: var(--space-3);
+            max-width: 820px;
+            margin: var(--space-7) auto 0;
+            text-align: left;
+        }
+
+        .commitment-card {
+            padding: var(--space-6);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-2xl);
+            background: var(--content-bg);
+        }
+
+        .commitment-card h3 {
+            margin: 0 0 var(--space-2);
+            font-size: 16px;
+        }
+
+        .commitment-card p {
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 12px;
+            line-height: 1.65;
+        }
+
+        .step-list {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: var(--space-4);
+            margin-top: var(--space-7);
+        }
+
+        .process-step {
+            padding: var(--space-6);
+            border-radius: var(--radius-3xl);
+            background: var(--input-bg);
+        }
+
+        .process-number {
+            width: 34px;
+            height: 34px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: var(--space-5);
+            border-radius: 50%;
+            background: var(--primary);
+            color: var(--card-bg);
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .process-step h3 {
+            margin: 0 0 var(--space-2);
+            font-size: 16px;
+        }
+
+        .process-step p {
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .feature-grid {
+            display: grid;
+            gap: var(--space-5);
+            margin-top: var(--space-7);
+        }
+
+        .feature-card {
+            height: 100%;
+            padding: var(--space-7);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-4xl);
+            background: var(--content-bg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .feature-card h3 {
+            margin: 0 0 var(--space-3);
+            font-size: 1.2rem;
+        }
+
+        .feature-card p {
+            margin: 0;
+            color: var(--text-muted);
+            line-height: 1.65;
+        }
+
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: var(--space-4);
+            max-width: 820px;
+            margin: var(--space-7) auto 0;
+        }
+
+        .benefit-item {
+            padding: var(--space-5) var(--space-6);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-2xl);
+            background: var(--content-bg);
+        }
+
+        .benefit-item strong {
+            display: block;
+            margin-bottom: var(--space-2);
+            font-size: 14px;
+        }
+
+        .benefit-item span {
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .faq-list {
+            max-width: 820px;
+            margin: var(--space-7) auto 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-item summary {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: var(--space-5);
+            padding: var(--space-5) var(--space-8) var(--space-5) 0;
+            list-style: none;
+            font-size: 14px;
+            font-weight: 650;
+            cursor: pointer;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: "+";
+            position: absolute;
+            top: 50%;
+            right: 4px;
+            color: var(--primary);
+            font-size: 1.2rem;
+            font-weight: 400;
+            transform: translateY(-50%);
+        }
+
+        .faq-item[open] summary::after {
+            transform: translateY(-50%) rotate(45deg);
+        }
+
+        .faq-answer {
+            max-width: 740px;
+            padding: 0 var(--space-8) var(--space-5) 0;
+            color: var(--text-muted);
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        .more-github-card {
+            max-width: 820px;
+            margin: var(--space-7) auto 0;
+            padding: var(--space-7);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-4xl);
+            background: var(--content-bg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .more-github-card h3 {
+            margin: 0 0 var(--space-2);
+            font-size: 1.2rem;
+        }
+
+        .more-github-card p {
+            margin: 0 0 var(--space-4);
+            color: var(--text-muted);
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        .contribute-contact-card {
+            max-width: 820px;
+            margin: var(--space-7) auto 0;
+            padding: var(--space-7);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-4xl);
+            background: var(--content-bg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .contribute-contact-card h3 {
+            margin: 0 0 var(--space-2);
+            font-size: 1.2rem;
+        }
+
+        .contribute-contact-card p {
+            max-width: 650px;
+            margin: 0 auto var(--space-5);
+            color: var(--text-muted);
+            font-size: 12px;
+            line-height: 1.65;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--space-2);
+        }
+
+        .contact-actions .btn-secondary {
+            padding: var(--space-3) var(--space-5);
+            font-size: 14px;
+        }
+
+        .projects-toolbar {
+            display: grid;
+            grid-template-columns: minmax(240px, 1.4fr) minmax(180px, 0.7fr) minmax(180px, 0.7fr) auto;
+            gap: var(--space-3);
+            max-width: 980px;
+            margin: 0 auto var(--space-5);
+            padding: var(--space-4);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-4xl);
+            background: var(--content-bg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .projects-toolbar input,
+        .projects-toolbar select {
+            width: 100%;
+            height: 46px;
+            padding: 0 var(--space-3);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            background: var(--input-bg);
+            color: var(--text);
+            font-family: var(--font);
+            font-size: 14px;
+            outline: none;
+        }
+
+        .projects-toolbar input:focus,
+        .projects-toolbar select:focus {
+            border-color: var(--primary);
+            background: var(--content-bg);
+            box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1);
+        }
+
+        .clear-projects {
+            padding: 0 var(--space-3);
+            border: 0;
+            border-radius: var(--radius-lg);
+            background: transparent;
+            color: var(--primary);
+            font-family: var(--font);
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .clear-projects:hover {
+            background: var(--input-bg);
+        }
+
+        .clear-projects.has-filters {
+            background: rgba(26, 115, 232, 0.12);
+            color: var(--link);
+        }
+
+        .project-alert {
+            margin: 0 0 var(--space-4);
+            padding: var(--space-3) var(--space-3);
+            border-radius: var(--radius-md);
+            font-size: 11px;
+            line-height: 1.55;
+        }
+
+        .project-alert strong {
+            display: block;
+            margin-bottom: var(--space-1);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .project-alert.critical {
+            border: 1px solid var(--accent-secondary);
+            background: var(--accent-secondary-soft);
+            color: var(--warning);
+        }
+
+        .project-alert.critical strong {
+            color: var(--warning);
+        }
+
+        .project-alert.high {
+            border: 1px solid var(--border);
+            background: var(--surface-sunken);
+            color: var(--text-muted);
+        }
+
+        .project-alert.high strong {
+            color: var(--text);
+        }
+
+        .tier-label {
+            display: inline-block;
+            margin-bottom: var(--space-2);
+            padding: var(--space-1) var(--space-2);
+            border-radius: var(--radius-pill);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .tier-label.critical {
+            background: var(--accent-secondary-soft);
+            color: var(--warning);
+        }
+
+        .tier-label.high {
+            background: var(--surface-sunken);
+            color: var(--text);
+        }
+
+        .tier-label.standard {
+            background: var(--input-bg);
+            color: var(--text-muted);
+        }
+
+        .tier-projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-2);
+            margin: var(--space-4) 0 0;
+        }
+
+        .tier-projects a {
+            display: inline-flex;
+            align-items: center;
+            padding: var(--space-1) var(--space-2);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-pill);
+            color: var(--text-muted);
+            font-size: 11px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .tier-projects a:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .project-modal-strict {
+            margin-top: var(--space-5);
+            padding: var(--space-4) var(--space-4);
+            border-radius: var(--radius-lg);
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .project-modal-strict.critical {
+            border: 1px solid var(--accent-secondary);
+            background: var(--accent-secondary-soft);
+            color: var(--warning);
+        }
+
+        .project-modal-strict.high {
+            border: 1px solid var(--border);
+            background: var(--surface-sunken);
+            color: var(--text-muted);
+        }
+
+        .project-modal-strict strong {
+            display: block;
+            margin-bottom: var(--space-1);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .projects-status {
+            max-width: 980px;
+            margin: 0 auto var(--space-6);
+            color: var(--text-muted);
+            font-size: 12px;
+            text-align: right;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: var(--space-5);
+        }
+
+        .projects-grid > :last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+        }
+
+        .project-card {
+            display: flex;
+            min-height: 340px;
+            flex-direction: column;
+            gap: 0;
+            padding: var(--space-6);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-4xl);
+            background: var(--content-bg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(3px);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.09);
+        }
+
+        .project-card[hidden] {
+            display: none;
+        }
+
+        .project-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: var(--space-3);
+            margin-bottom: var(--space-4);
+        }
+
+        .project-category,
+        .project-language {
+            display: inline-flex;
+            align-items: center;
+            padding: var(--space-1) var(--space-2);
+            border-radius: var(--radius-pill);
+            background: var(--input-bg);
+            color: var(--text-muted);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .project-language {
+            background: rgba(26, 115, 232, 0.12);
+            color: var(--link);
+        }
+
+        .project-card h3 {
+            margin: 0 0 var(--space-2);
+            font-size: 1.3rem;
+            line-height: 1.3;
+        }
+
+        .project-repo {
+            margin: 0 0 var(--space-4);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            word-break: break-word;
+        }
+
+        .project-summary {
+            margin: 0 0 var(--space-5);
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.65;
+        }
+
+        .project-facts {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-3);
+            margin: 0 0 var(--space-5);
+        }
+
+        .project-facts div {
+            min-width: 0;
+            padding: var(--space-3) var(--space-3);
+            border-radius: var(--radius-md);
+            background: var(--input-bg);
+        }
+
+        .project-facts .level-fact {
+            grid-column: 1 / -1;
+        }
+
+        .project-facts dt {
+            margin: 0 0 var(--space-1);
+            color: var(--text-muted);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .project-facts dd {
+            margin: 0;
+            color: var(--text);
+            font-size: 12px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .project-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-2);
+            margin-bottom: var(--space-6);
+        }
+
+        .project-skills span {
+            padding: var(--space-1) var(--space-2);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            color: var(--text-muted);
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .project-actions {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: var(--space-3);
+            margin-top: auto;
+            padding-top: var(--space-4);
+            border-top: 1px solid var(--border);
+        }
+
+        .project-actions .btn {
+            padding: var(--space-2) var(--space-4);
+            font-size: 12px;
+        }
+
+        .project-note {
+            color: var(--text-muted);
+            font-size: 11px;
+        }
+
+        .no-projects {
+            display: none;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: var(--space-8) var(--space-6);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-4xl);
+            background: var(--content-bg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .no-projects.show {
+            display: block;
+        }
+
+        .no-projects p {
+            margin: var(--space-2) 0 var(--space-5);
+            color: var(--text-muted);
+        }
+
+        .project-modal {
+            position: relative;
+            display: flex;
+            width: min(92%, 780px);
+            max-height: 88vh;
+            padding: 0;
+            overflow: hidden;
+            text-align: left;
+            border: 1px solid var(--border);
+        }
+
+        #projectModalContent {
+            width: 100%;
+            max-height: 88vh;
+            overflow-y: auto;
+            padding: var(--space-7) var(--space-7) var(--space-6);
+            scrollbar-gutter: stable;
+        }
+
+        .project-modal-close {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            z-index: 3;
+            background: var(--input-bg);
+        }
+
+        .project-modal-header {
+            padding-right: var(--space-8);
+        }
+
+        .project-modal-eyebrow {
+            display: block;
+            margin-bottom: var(--space-2);
+            color: var(--primary);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .project-modal-header h3 {
+            margin: 0 0 var(--space-2);
+            font-size: 1.5rem;
+            line-height: 1.25;
+        }
+
+        .project-modal-header p {
+            max-width: 650px;
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 12px;
+            line-height: 1.65;
+        }
+
+        .project-modal-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-2);
+            margin-top: var(--space-3);
+        }
+
+        .project-modal-meta span {
+            padding: var(--space-1) var(--space-2);
+            border-radius: var(--radius-pill);
+            background: var(--input-bg);
+            color: var(--text-muted);
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .project-modal-facts {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: var(--space-2);
+            margin: var(--space-5) 0 var(--space-1);
+            padding: var(--space-3);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            background: var(--input-bg);
+        }
+
+        .project-modal-fact {
+            min-width: 0;
+        }
+
+        .project-modal-fact dt {
+            margin: 0 0 var(--space-1);
+            color: var(--text-muted);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .project-modal-fact dd {
+            margin: 0;
+            color: var(--text);
+            font-size: 11px;
+            font-weight: 650;
+            line-height: 1.4;
+        }
+
+        .project-modal-section {
+            margin-top: var(--space-5);
+            padding-top: var(--space-5);
+            border-top: 1px solid var(--border);
+        }
+
+        .project-modal-section h4 {
+            margin: 0 0 var(--space-2);
+            font-size: 14px;
+        }
+
+        .project-modal-section ul {
+            margin: 0;
+            padding-left: var(--space-5);
+            color: var(--text-muted);
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .project-modal-section li {
+            margin-bottom: var(--space-1);
+            padding-left: var(--space-1);
+        }
+
+        .project-modal-section a {
+            color: var(--primary);
+            font-weight: 600;
+            word-break: break-word;
+        }
+
+        .project-modal-context {
+            margin-top: var(--space-5);
+            padding: var(--space-4) var(--space-4);
+            border-radius: var(--radius-lg);
+            background: rgba(26, 115, 232, 0.12);
+            color: var(--text-muted);
+            font-size: 11px;
+            line-height: 1.55;
+        }
+
+        .project-modal-context strong {
+            display: block;
+            margin-bottom: var(--space-1);
+            color: var(--text);
+            font-size: 12px;
+        }
+
+        .project-modal-actions {
+            position: sticky;
+            bottom: -24px;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: var(--space-4);
+            margin: var(--space-5) -var(--space-7) -var(--space-6);
+            padding: var(--space-4) var(--space-7) var(--space-5);
+            border-top: 1px solid var(--border);
+            background: var(--modal-bg);
+            box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .project-modal-actions p {
+            max-width: 420px;
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 11px;
+            line-height: 1.5;
+        }
+
+        .project-modal-actions .btn {
+            flex: 0 0 auto;
+            padding: var(--space-2) var(--space-4);
+            font-size: 12px;
+        }
+
+
+        .site-footer .footer-bottom {
+            opacity: 0.9;
+        }
+
+        .site-footer .legal-links a {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 900px) {
+            .projects-toolbar {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .projects-toolbar .search-field {
+                grid-column: 1 / -1;
+            }
+
+            .company-profile {
+                grid-template-columns: 1fr;
+                gap: var(--space-6);
+            }
+
+            .feature-grid,
+            .step-list {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            main > section {
+                padding: var(--space-6) 0;
+            }
+
+            .projects-toolbar,
+            .projects-grid,
+            .feature-grid,
+            .benefit-grid,
+            .step-list,
+            .commitment-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .projects-toolbar .search-field {
+                grid-column: auto;
+            }
+
+            .projects-toolbar {
+                padding: var(--space-3);
+            }
+
+            .projects-status {
+                text-align: left;
+            }
+
+            .company-profile {
+                padding: var(--space-6) var(--space-5);
+            }
+
+            .project-card {
+                min-height: 0;
+                padding: var(--space-6);
+            }
+
+            .project-modal {
+                width: 94%;
+                max-height: 90vh;
+                padding: 0;
+            }
+
+            #projectModalContent {
+                max-height: 90vh;
+                padding: var(--space-6) var(--space-5) var(--space-5);
+            }
+
+            .project-modal-facts {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .project-modal-actions {
+                position: static;
+                align-items: flex-start;
+                flex-direction: column;
+                margin: var(--space-5) -var(--space-5) -var(--space-5);
+                padding: var(--space-4) var(--space-5) var(--space-4);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .company-facts,
+            .project-facts,
+            .project-modal-facts {
+                grid-template-columns: 1fr;
+            }
+
+            .project-facts .level-fact {
+                grid-column: auto;
+            }
+
+            .project-actions {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="topbar" aria-label="Primary">
+    <a class="topbar-brand" href="/">
+      <img src="/assets/images/logo/XPDevs.png" alt="" width="44" height="44">
+      <span>XPDevs</span>
+    </a>
+
+    <div class="topbar-center">
+      <div class="dropdown">
+        <button class="topbar-link dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="productsMenu">Products <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <div class="dropdown-content" id="productsMenu" role="menu">
+          <a href="/products/Doors/" role="menuitem"><strong>DoorsOS</strong><span>Simple desktop operating system</span></a>
+          <a href="/products/Gateway/" role="menuitem"><strong>Gateway Search</strong><span>Private search engine</span></a>
+          <a href="/products/AI/" role="menuitem"><strong>Genesis AI</strong><span>AI assistant</span></a>
+          <a href="/products/WebForge/" role="menuitem"><strong>WebForge</strong><span>Visual website builder</span></a>
+          <a href="/products/OFL/" role="menuitem"><strong>Open Fast Lookup</strong><span>Fast reference lookups</span></a>
+          <a href="https://xpdevs.github.io/CastOS/" role="menuitem"><strong>CastOS</strong><span>Open-source streaming alternative</span></a>
+          <a href="https://github.com/XPDevs/XPDevs-Music" role="menuitem"><strong>XPDevs Music</strong><span>Android player for the Internet Archive</span></a>
+          <a href="https://xpdevs.github.io/XPDevs-Video/" role="menuitem"><strong>XPDevs Video</strong><span>Internet Archive film and audio front end</span></a>
+          <a href="/#more-projects" role="menuitem"><strong>More projects</strong><span>Other tools and apps on GitHub</span></a>
+        </div>
+      </div>
+      <a class="topbar-link" href="/docs/kernel/">Kernel</a>
+      <a class="topbar-link" href="/community/beta/">Beta</a>
+      <a class="topbar-link" href="/community/contribute/">Contribute</a>
+      <div class="dropdown">
+        <button class="topbar-link dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="resourcesMenu">Resources <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <div class="dropdown-content" id="resourcesMenu" role="menu">
+          <a href="/about/" role="menuitem"><strong>About XPDevs</strong><span>Who we are and what we make</span></a>
+          <a href="/community/feedback/" role="menuitem"><strong>Feedback</strong><span>Report a bug or share an idea</span></a>
+          <a href="/docs/ErrorCodes/" role="menuitem"><strong>Error reference</strong><span>Code meanings and fixes</span></a>
+          <a href="/legal/rules/" role="menuitem"><strong>Rules and policies</strong><span>Terms, privacy and legal</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <a class="icon-btn" href="https://github.com/XPDevs" aria-label="XPDevs on GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+      <a class="btn-primary btn-sm" href="/download/OS-downloader/" data-download>Download</a>
+      <button class="hamburger" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+  <div class="mobile-nav" id="mobileNav" aria-label="Site navigation">
+    <div class="drawer-head">
+      <a class="topbar-brand" href="/">
+        <img src="/assets/images/logo/XPDevs.png" alt="" width="44" height="44">
+        <span>XPDevs</span>
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+    <p class="drawer-group">Products</p>
+    <ul class="drawer-list">
+      <li><a href="/products/Doors/">DoorsOS</a></li>
+      <li><a href="/products/Gateway/">Gateway Search</a></li>
+      <li><a href="/products/AI/">Genesis AI</a></li>
+      <li><a href="/products/WebForge/">WebForge</a></li>
+      <li><a href="/products/OFL/">Open Fast Lookup</a></li>
+      <li><a href="https://xpdevs.github.io/CastOS/">CastOS</a></li>
+      <li><a href="https://github.com/XPDevs/XPDevs-Music">XPDevs Music</a></li>
+      <li><a href="https://xpdevs.github.io/XPDevs-Video/">XPDevs Video</a></li>
+    </ul>
+    <p class="drawer-group">Explore</p>
+    <ul class="drawer-list">
+      <li><a href="/">Home</a></li>
+      <li><a href="/download/OS-downloader/">Downloads</a></li>
+      <li><a href="/docs/kernel/">Kernel</a></li>
+      <li><a href="/community/beta/">Beta program</a></li>
+      <li><a href="/community/contribute/">Contribute</a></li>
+      <li><a href="/community/feedback/">Feedback</a></li>
+      <li><a href="/docs/ErrorCodes/">Error reference</a></li>
+    </ul>
+    <p class="drawer-group">More</p>
+    <ul class="drawer-list">
+      <li><a href="/#more-projects">More projects</a></li>
+      <li><a href="/about/">About XPDevs</a></li>
+      <li><a href="/legal/rules/">Rules and policies</a></li>
+      <li><a href="https://github.com/XPDevs">GitHub</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a class="btn-primary" href="/download/OS-downloader/" data-download>Download</a>
+    </div>
+  </div>
+
+  
+  <main id="main">
+    <header class="page-hero">
+        <p class="page-hero-eyebrow">Open source</p>
+        <h1>Contribute to XPDevs</h1>
+        <p>Everything here is public and open to anyone. Pick a repository, open an issue, or send a pull request.</p>
+        <p style="margin-top: var(--space-3); font-size: 16px;">No application form. No CV. No interview. No minimum experience. Start with whichever project looks interesting.</p>
+    </header>
+
+    <section class="project-overview">
+        <div class="container">
+            <div class="company-profile">
+                <div>
+                    <span class="section-eyebrow">How it works</span>
+                    <h2>Pick a repository. Change something. That is the whole process.</h2>
+                    <p>XPDevs is a one person open source project run from the United Kingdom. The repositories listed below cover operating systems, low level systems work, compilers, networking frameworks, AI tools, browser apps, media tools, and libraries. Every one of them is public and none of them are locked down, so you do not need permission to work on them. Fork a repository, make it better, and open a pull request. If you are not sure where to start, open an issue and ask, that is genuinely welcome too.</p>
+                </div>
+                <div class="company-facts" aria-label="Contribution facts">
+                    <div class="company-fact"><strong>Open to anyone</strong><span>No application, no CV</span></div>
+                    <div class="company-fact"><strong>Public code</strong><span>Fork and change freely</span></div>
+                    <div class="company-fact"><strong>Any skill</strong><span>Code, docs, design, testing</span></div>
+                    <div class="company-fact"><strong>No experience</strong><span>Helpful first changes listed</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="open-projects">
+        <div class="container">
+            <h2 style="text-align: center;">Repositories you can work on</h2>
+            <p class="contribute-intro">Each card below is a single real repository you can clone right now. Pick whatever matches the skills you already have, or try something completely new to you.</p>
+
+            <div class="projects-toolbar" role="search" aria-label="Filter repositories">
+                <label class="search-field">
+                    <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0);">Search repositories</span>
+                    <input id="projectSearch" type="search" placeholder="Search by name, language, or idea">
+                </label>
+                <label>
+                    <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0);">Filter by category</span>
+                    <select id="categoryFilter">
+                        <option value="all">All categories</option>
+                        <option value="Operating systems">Operating systems</option>
+                        <option value="Systems and networking">Systems and networking</option>
+                        <option value="Languages and compilers">Languages and compilers</option>
+                        <option value="AI and search">AI and search</option>
+                        <option value="Tools and utilities">Tools and utilities</option>
+                        <option value="Website">Website</option>
+                    </select>
+                </label>
+                <label>
+                    <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0);">Filter by entry level</span>
+                    <select id="levelFilter">
+                        <option value="all">All entry levels</option>
+                        <option value="Easy first change">Easy first change</option>
+                        <option value="Comfortable">Comfortable</option>
+                        <option value="Ambitious">Ambitious</option>
+                    </select>
+                </label>
+                <button class="clear-projects" id="clearProjects" type="button">Clear filters</button>
+            </div>
+
+            <div class="projects-status" id="projectsStatus" aria-live="polite">Showing 21 repositories.</div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <article class="project-card" data-project="website" data-category="Website" data-level="Easy first change">
+                    <div class="project-card-top">
+                        <span class="project-category">Website</span>
+                        <span class="project-language">HTML</span>
+                    </div>
+                    <h3>XPDevs Website</h3>
+                    <p class="project-repo">github.com/XPDevs/xpdevs.github.io</p>
+                    <p class="project-summary">The official XPDevs website, and the page you are reading right now. Plain HTML, shared CSS, and a small amount of JavaScript.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Easiest place to start</dd></div>
+                        <div><dt>Main language</dt><dd>HTML, CSS, JavaScript</dd></div>
+                        <div><dt>Repo type</dt><dd>Static website</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>HTML</span><span>CSS</span><span>Accessibility</span><span>Copywriting</span></div>
+                    <div class="project-actions"><span class="project-note">Changes show up instantly</span><button class="btn view-project" type="button" data-view-project="website">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="gateway" data-category="AI and search" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">AI and search</span>
+                        <span class="project-language">JavaScript</span>
+                    </div>
+                    <h3>gateway</h3>
+                    <p class="project-repo">github.com/XPDevs/gateway</p>
+                    <p class="project-summary">A search engine built from scratch, with no third party search service and no hidden layers.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, self contained</dd></div>
+                        <div><dt>Main language</dt><dd>JavaScript</dd></div>
+                        <div><dt>Repo type</dt><dd>Search engine</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>Indexing</span><span>Ranking</span><span>Parsing</span><span>Benchmarks</span></div>
+                    <div class="project-actions"><span class="project-note">Small enough to read fully</span><button class="btn view-project" type="button" data-view-project="gateway">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="webforge" data-category="Tools and utilities" data-level="Easy first change">
+                    <div class="project-card-top">
+                        <span class="project-category">Tools and utilities</span>
+                        <span class="project-language">JavaScript</span>
+                    </div>
+                    <h3>WebForge</h3>
+                    <p class="project-repo">github.com/XPDevs/WebForge</p>
+                    <p class="project-summary">A manual visual website builder that runs entirely in your browser. Place blocks, edit text, images and styles, and export plain HTML, CSS and JavaScript you can host anywhere.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Easy first change, nothing to install</dd></div>
+                        <div><dt>Main language</dt><dd>HTML, CSS, JavaScript</dd></div>
+                        <div><dt>Repo type</dt><dd>Browser app</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>JavaScript</span><span>UI</span><span>Templates</span><span>Export</span></div>
+                    <div class="project-actions"><span class="project-note">Runs fully in your browser</span><button class="btn view-project" type="button" data-view-project="webforge">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="ofl" data-category="AI and search" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">AI and search</span>
+                        <span class="project-language">JavaScript</span>
+                    </div>
+                    <h3>OFL</h3>
+                    <p class="project-repo">github.com/XPDevs/OFL</p>
+                    <p class="project-summary">A new fast search standard for databases, proposed as an open specification that anyone can implement.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, writing helps most</dd></div>
+                        <div><dt>Main language</dt><dd>JavaScript, specification</dd></div>
+                        <div><dt>Repo type</dt><dd>Specification and reference</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>Specification</span><span>Search</span><span>Databases</span><span>Reference implementation</span></div>
+                    <div class="project-actions"><span class="project-note">Writing input is as useful as code</span><button class="btn view-project" type="button" data-view-project="ofl">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="castos" data-category="Tools and utilities" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">Tools and utilities</span>
+                        <span class="project-language">C</span>
+                    </div>
+                    <h3>CastOS</h3>
+                    <p class="project-repo">github.com/XPDevs/CastOS</p>
+                    <p class="project-summary">A free, open-source alternative to Chromecast. CastOS streams media to a screen on your local network, is written in C and is released under the MIT licence.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, networking helps</dd></div>
+                        <div><dt>Main language</dt><dd>C</dd></div>
+                        <div><dt>Repo type</dt><dd>Streaming app</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>C</span><span>Networking</span><span>Media</span><span>Device discovery</span></div>
+                    <div class="project-actions"><span class="project-note">MIT licence, small codebase</span><button class="btn view-project" type="button" data-view-project="castos">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="xpdevs-video" data-category="Tools and utilities" data-level="Easy first change">
+                    <div class="project-card-top">
+                        <span class="project-category">Tools and utilities</span>
+                        <span class="project-language">JavaScript</span>
+                    </div>
+                    <h3>XPDevs Video</h3>
+                    <p class="project-repo">github.com/XPDevs/XPDevs-Video</p>
+                    <p class="project-summary">A static, no-account front end for the Internet Archive's film and audio collections. It runs in the browser with no backend and no login.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Easy first change, static site</dd></div>
+                        <div><dt>Main language</dt><dd>JavaScript</dd></div>
+                        <div><dt>Repo type</dt><dd>Static web app</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Web APIs</span></div>
+                    <div class="project-actions"><span class="project-note">No account, no backend</span><button class="btn view-project" type="button" data-view-project="xpdevs-video">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="xpdevs-music" data-category="Tools and utilities" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">Tools and utilities</span>
+                        <span class="project-language">Kotlin</span>
+                    </div>
+                    <h3>XPDevs Music</h3>
+                    <p class="project-repo">github.com/XPDevs/XPDevs-Music</p>
+                    <p class="project-summary">A free Android player for the Internet Archive. The source code is released under the GPL-3.0 licence.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, Android helpful</dd></div>
+                        <div><dt>Main language</dt><dd>Kotlin</dd></div>
+                        <div><dt>Repo type</dt><dd>Android app</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>Kotlin</span><span>Android</span><span>Audio playback</span><span>Accessibility</span></div>
+                    <div class="project-actions"><span class="project-note">GPL-3.0 licence</span><button class="btn view-project" type="button" data-view-project="xpdevs-music">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="xpdevs-networkos" data-category="Systems and networking" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">Systems and networking</span>
+                        <span class="project-language">Python</span>
+                    </div>
+                    <h3>XPDevs NetworkOS</h3>
+                    <p class="project-repo">github.com/XPDevs/xpdevs-networkos</p>
+                    <p class="project-summary">Turns a Raspberry Pi 3 B into a Wi-Fi router with network-wide Pi-hole ad blocking and an administration dashboard.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, networking helps</dd></div>
+                        <div><dt>Main language</dt><dd>Python</dd></div>
+                        <div><dt>Repo type</dt><dd>Router operating system</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>Python</span><span>Linux</span><span>Networking</span><span>Pi-hole</span></div>
+                    <div class="project-actions"><span class="project-note">Runs on a Raspberry Pi 3 B</span><button class="btn view-project" type="button" data-view-project="xpdevs-networkos">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="fossdive" data-category="Tools and utilities" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">Tools and utilities</span>
+                        <span class="project-language">C</span>
+                    </div>
+                    <h3>FossDive</h3>
+                    <p class="project-repo">github.com/XPDevs/FossDive</p>
+                    <p class="project-summary">A free, open-source Linux desktop control tool. It covers screenshots, mouse, keyboard and window control, plus an on-screen agent cursor and a JSON session protocol.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, Linux desktop work</dd></div>
+                        <div><dt>Main language</dt><dd>C</dd></div>
+                        <div><dt>Repo type</dt><dd>Desktop control tool</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>C</span><span>Linux</span><span>Desktop automation</span><span>JSON protocol</span></div>
+                    <div class="project-actions"><span class="project-note">Linux desktop tool</span><button class="btn view-project" type="button" data-view-project="fossdive">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="ntfy-phone" data-category="Tools and utilities" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">Tools and utilities</span>
+                        <span class="project-language">Kotlin</span>
+                    </div>
+                    <h3>ntfy-phone</h3>
+                    <p class="project-repo">github.com/XPDevs/ntfy-phone</p>
+                    <p class="project-summary">An Android app that turns a private ntfy.sh topic into an incoming phone call.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, Android helpful</dd></div>
+                        <div><dt>Main language</dt><dd>Kotlin</dd></div>
+                        <div><dt>Repo type</dt><dd>Android app</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>Kotlin</span><span>Android</span><span>Notifications</span><span>ntfy</span></div>
+                    <div class="project-actions"><span class="project-note">Small Android app</span><button class="btn view-project" type="button" data-view-project="ntfy-phone">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="telcom" data-category="Systems and networking" data-level="Ambitious">
+                    <div class="project-card-top">
+                        <span class="project-category">Systems and networking</span>
+                        <span class="project-language">C</span>
+                    </div>
+                    <h3>telcom</h3>
+                    <p class="project-repo">github.com/XPDevs/telcom</p>
+                    <p class="project-summary">An open source framework for managing packet queues and latency on access network equipment.</p>
+                    <p class="project-alert high"><strong>Serious project</strong>Network infrastructure code, so it is reviewed closely. It matters, and mistakes here break things further down the line.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Ambitious, real systems work</dd></div>
+                        <div><dt>Main language</dt><dd>C</dd></div>
+                        <div><dt>Repo type</dt><dd>Infrastructure framework</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>C</span><span>Networking</span><span>Queues</span><span>Latency</span></div>
+                    <div class="project-actions"><span class="project-note">Targets real network gear</span><button class="btn view-project" type="button" data-view-project="telcom">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="retroboot" data-category="Systems and networking" data-level="Ambitious">
+                    <div class="project-card-top">
+                        <span class="project-category">Systems and networking</span>
+                        <span class="project-language">C</span>
+                    </div>
+                    <h3>RetroBoot</h3>
+                    <p class="project-repo">github.com/XPDevs/RetroBoot</p>
+                    <p class="project-summary">A lightweight UEFI compatibility layer that lets legacy BIOS based operating systems boot on modern hardware, with no changes to the operating system itself.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Ambitious, hardware involved</dd></div>
+                        <div><dt>Main language</dt><dd>C</dd></div>
+                        <div><dt>Repo type</dt><dd>UEFI application</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>C</span><span>UEFI</span><span>Bootloaders</span><span>Compatibility</span></div>
+                    <div class="project-actions"><span class="project-note">Fully documented already</span><button class="btn view-project" type="button" data-view-project="retroboot">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="nexshell" data-category="Operating systems" data-level="Ambitious">
+                    <div class="project-card-top">
+                        <span class="project-category">Operating systems</span>
+                        <span class="project-language">C</span>
+                    </div>
+                    <h3>NexShell</h3>
+                    <p class="project-repo">github.com/XPDevs/NexShell</p>
+                    <p class="project-summary">The NexShell source code, the low level environment the other XPDevs systems are built on.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Ambitious, foundational code</dd></div>
+                        <div><dt>Main language</dt><dd>C</dd></div>
+                        <div><dt>Repo type</dt><dd>System source code</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>C</span><span>Shells</span><span>Terminals</span><span>Systems</span></div>
+                    <div class="project-actions"><span class="project-note">Core of the ecosystem</span><button class="btn view-project" type="button" data-view-project="nexshell">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="doorsos-server" data-category="Operating systems" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">Operating systems</span>
+                        <span class="project-language">HTML</span>
+                    </div>
+                    <h3>DoorsOS Server</h3>
+                    <p class="project-repo">github.com/XPDevs/DoorsOS-Server</p>
+                    <p class="project-summary">The DoorsOS Server operating system, running as an interface in the browser with its own server build.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable for web developers</dd></div>
+                        <div><dt>Main language</dt><dd>HTML, CSS, JavaScript</dd></div>
+                        <div><dt>Repo type</dt><dd>Operating system</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>JavaScript</span><span>Windows</span><span>Virtual file system</span><span>UI</span></div>
+                    <div class="project-actions"><span class="project-note">Deployed and in use</span><button class="btn view-project" type="button" data-view-project="doorsos-server">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="auraos" data-category="Operating systems" data-level="Easy first change">
+                    <div class="project-card-top">
+                        <span class="project-category">Operating systems</span>
+                        <span class="project-language">HTML</span>
+                    </div>
+                    <h3>AuraOS</h3>
+                    <p class="project-repo">github.com/XPDevs/AuraOS</p>
+                    <p class="project-summary">The AuraOS interface, a separate desktop design built on the idea that an operating system should feel calm and uncluttered.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Easy first change</dd></div>
+                        <div><dt>Main language</dt><dd>HTML, CSS, JavaScript</dd></div>
+                        <div><dt>Repo type</dt><dd>Operating system interface</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>CSS</span><span>Interface design</span><span>Settings</span><span>Responsive layout</span></div>
+                    <div class="project-actions"><span class="project-note">Live on the website</span><button class="btn view-project" type="button" data-view-project="auraos">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="genesis-ai" data-category="AI and search" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">AI and search</span>
+                        <span class="project-language">JavaScript</span>
+                    </div>
+                    <h3>Genesis AI</h3>
+                    <p class="project-repo">github.com/XPDevs/Genesis-AI</p>
+                    <p class="project-summary">An experimental browser based AI platform where behaviour is defined in plain JSON, with no model downloads and no server calls for the main chat.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, nothing to install</dd></div>
+                        <div><dt>Main language</dt><dd>JavaScript and JSON</dd></div>
+                        <div><dt>Repo type</dt><dd>Web application</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>JavaScript</span><span>JSON behaviour</span><span>Text analysis</span><span>Image analysis</span></div>
+                    <div class="project-actions"><span class="project-note">README explains the design</span><button class="btn view-project" type="button" data-view-project="genesis-ai">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="lm-studio-image-search" data-category="AI and search" data-level="Easy first change">
+                    <div class="project-card-top">
+                        <span class="project-category">AI and search</span>
+                        <span class="project-language">TypeScript</span>
+                    </div>
+                    <h3>LM Studio Image Search</h3>
+                    <p class="project-repo">github.com/XPDevs/LM-Studio-Image-Search</p>
+                    <p class="project-summary">An MCP server that lets models trained for tool use in LM Studio search the web for images and display them.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Easy first change</dd></div>
+                        <div><dt>Main language</dt><dd>TypeScript</dd></div>
+                        <div><dt>Repo type</dt><dd>MCP server</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>TypeScript</span><span>MCP</span><span>Tool use</span><span>Web APIs</span></div>
+                    <div class="project-actions"><span class="project-note">Modern, tidy codebase</span><button class="btn view-project" type="button" data-view-project="lm-studio-image-search">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="asm-plus" data-category="Languages and compilers" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">Languages and compilers</span>
+                        <span class="project-language">C</span>
+                    </div>
+                    <h3>ASM plus</h3>
+                    <p class="project-repo">github.com/XPDevs/ASM-plus-</p>
+                    <p class="project-summary">A compiler that turns a friendlier custom assembly dialect into real x86 assembly, built to make bootloader assembly approachable for beginners.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, small clear codebase</dd></div>
+                        <div><dt>Main language</dt><dd>C</dd></div>
+                        <div><dt>Repo type</dt><dd>Compiler</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>C</span><span>Assemblers</span><span>x86</span><span>Linux or WSL</span></div>
+                    <div class="project-actions"><span class="project-note">Runs on Linux or WSL</span><button class="btn view-project" type="button" data-view-project="asm-plus">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="xpdevs-studio" data-category="Tools and utilities" data-level="Easy first change">
+                    <div class="project-card-top">
+                        <span class="project-category">Tools and utilities</span>
+                        <span class="project-language">JavaScript</span>
+                    </div>
+                    <h3>XPDevs Studio</h3>
+                    <p class="project-repo">github.com/XPDevs/XPDevs-Studio</p>
+                    <p class="project-summary">A small Linux style IDE that runs in the browser. There is very little code to read first, which makes it a good early project.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Easy first change</dd></div>
+                        <div><dt>Main language</dt><dd>JavaScript</dd></div>
+                        <div><dt>Repo type</dt><dd>Developer tool</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>Editors</span><span>Syntax highlighting</span><span>File trees</span><span>UI</span></div>
+                    <div class="project-actions"><span class="project-note">Lots left to build</span><button class="btn view-project" type="button" data-view-project="xpdevs-studio">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="js2py" data-category="Tools and utilities" data-level="Easy first change">
+                    <div class="project-card-top">
+                        <span class="project-category">Tools and utilities</span>
+                        <span class="project-language">HTML</span>
+                    </div>
+                    <h3>JS2PY</h3>
+                    <p class="project-repo">github.com/XPDevs/JS2PY</p>
+                    <p class="project-summary">A program that converts JavaScript into Python, so scripts can move between the two languages without being rewritten by hand.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Easy first change</dd></div>
+                        <div><dt>Main language</dt><dd>JavaScript, HTML</dd></div>
+                        <div><dt>Repo type</dt><dd>Converter tool</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>Parsing</span><span>Conversion</span><span>Edge cases</span><span>Error messages</span></div>
+                    <div class="project-actions"><span class="project-note">Small and understandable</span><button class="btn view-project" type="button" data-view-project="js2py">View project</button></div>
+                </article>
+
+                <article class="project-card" data-project="hostly" data-category="Tools and utilities" data-level="Comfortable">
+                    <div class="project-card-top">
+                        <span class="project-category">Tools and utilities</span>
+                        <span class="project-language">HTML</span>
+                    </div>
+                    <h3>Hostly</h3>
+                    <p class="project-repo">github.com/XPDevs/Hostly</p>
+                    <p class="project-summary">A free website hosting project, built so anyone can put a site online without a hosting subscription.</p>
+                    <dl class="project-facts">
+                        <div class="level-fact"><dt>Entry level</dt><dd>Comfortable, infrastructure focused</dd></div>
+                        <div><dt>Main language</dt><dd>HTML, CSS, JavaScript</dd></div>
+                        <div><dt>Repo type</dt><dd>Hosting service</dd></div>
+                    </dl>
+                    <div class="project-skills"><span>Hosting</span><span>Uploads</span><span>Deployments</span><span>Security</span></div>
+                    <div class="project-actions"><span class="project-note">Real service, real users</span><button class="btn view-project" type="button" data-view-project="hostly">View project</button></div>
+                </article>
+            </div>
+
+            <div class="no-projects" id="noProjects">
+                <h3>No exact match found</h3>
+                <p id="noProjectsReason">Those filters are still applied, so clear one to widen the results.</p>
+                <button class="btn" id="noProjectsClear" type="button">Clear all filters</button>
+                <p style="margin-top: var(--space-4);"><a href="https://github.com/XPDevs?tab=repositories">Or browse all XPDevs repositories on GitHub</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-to-contribute">
+        <div class="container" style="text-align: center;">
+            <h2>How to contribute</h2>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--text-muted); line-height: 1.7;">There is no application process. If you want to help, the fastest route is to open the repository and start reading it. Anything that gets merged is credited in the project documentation.</p>
+            <div class="step-list">
+                <div class="process-step"><span class="process-number">1</span><h3>Find something</h3><p>Browse the repositories above. Read the source, the README, and any open issues on the one you picked.</p></div>
+                <div class="process-step"><span class="process-number">2</span><h3>Ask or claim it</h3><p>Open an issue saying what you would like to change. This stops two people doing the same work and lets you check the idea fits the project.</p></div>
+                <div class="process-step"><span class="process-number">3</span><h3>Fork and change it</h3><p>Fork the repository, make your change, and commit it with a clear message describing what changed and why.</p></div>
+                <div class="process-step"><span class="process-number">4</span><h3>Open a pull request</h3><p>Send the pull request. Expect honest feedback, be willing to adjust, and be patient while it is reviewed.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="credits">
+        <div class="container" style="text-align: center;">
+            <h2>You will be credited</h2>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--text-muted); line-height: 1.7;">Contributing gets your name into the project's documentation, permanently, next to the work itself. It is not a token mention either, it is a real entry in a real file.</p>
+            <div class="benefit-grid" style="text-align: left;">
+                <div class="benefit-item"><strong>Listed in the README</strong><span>Merged contributions go into the repository's README file, in a contributors or credits section, so your name sits alongside the project you helped build.</span></div>
+                <div class="benefit-item"><strong>Named in the docs</strong><span>If your change affects something the documentation describes, the relevant docs get updated and your name goes in there too, not just in the README.</span></div>
+                <div class="benefit-item"><strong>Every kind of contribution counts</strong><span>Code, documentation, a test, a bug report, a translation, or a design fix. It does not have to be a large pull request to be worth crediting.</span></div>
+                <div class="benefit-item"><strong>Use whichever name you want</strong><span>You are listed under the name you ask for, which does not have to match your GitHub username. Mention it in your pull request and that is what gets used.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ways-to-help">
+        <div class="container" style="text-align: center;">
+            <h2>Ways to help that are not code</h2>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--text-muted); line-height: 1.7;">These projects have far more to do than there are people, and none of the work below is less valuable than writing code.</p>
+            <div class="feature-grid" style="text-align: left;">
+                <div class="feature-card">
+                    <h3>Documentation</h3>
+                    <p>Write setup guides, explain how something works, or fix a README that confused you. If a page confused you, someone else will be confused by it too.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Testing and bug reports</h3>
+                    <p>Install a project, try it on hardware you own, and report what breaks. A clear reproduction is often worth more than a fix.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Design and accessibility</h3>
+                    <p>Improve contrast, keyboard support, focus states, mobile layout, and screen reader labels across the web projects.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Translation</h3>
+                    <p>Translate documentation, interfaces, and error codes. The error code reference is a good place to start, because error messages are read by people under stress.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Examples and tutorials</h3>
+                    <p>Write a small demo showing how to use NexShell, ASM plus, or gateway. Teaching something is one of the best ways to find gaps in a project.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Community and review</h3>
+                    <p>Answer questions from people using the projects, help newcomers get their first commit merged, and give kind, useful feedback on pull requests.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="good-first-changes">
+        <div class="container" style="text-align: center;">
+            <h2>Good first changes</h2>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--text-muted); line-height: 1.7;">If you have never contributed to anything before, these are the least intimidating places to start.</p>
+            <div class="benefit-grid" style="text-align: left;">
+                <div class="benefit-item"><strong>Fix a typo or broken link</strong><span>Every repository here has documentation. A wrong link or an unclear sentence is a real problem and a real fix.</span></div>
+                <div class="benefit-item"><strong>Add an example</strong><span>Most of these projects have no examples folder yet. One working example teaches people more than any README rewrite.</span></div>
+                <div class="benefit-item"><strong>Improve the website</strong><span>The site is plain HTML and CSS. Fixing an accessibility problem or tidying a page is a safe, contained first change.</span></div>
+                <div class="benefit-item"><strong>Report and confirm a bug</strong><span>Reproducing an existing bug, or confirming one still happens on your machine, genuinely moves a project forward.</span></div>
+                <div class="benefit-item"><strong>Test on a different device</strong><span>These projects are built on one person's hardware. Testing on your phone, tablet, or an older machine finds real problems.</span></div>
+                <div class="benefit-item"><strong>Write a specification section</strong><span>OFL benefits far more from a clear written rule than from new code, and there is plenty left to write.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="review-standards">
+        <div class="container" style="text-align: center;">
+            <h2>How seriously each project is taken</h2>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--text-muted); line-height: 1.7;">Not every repository carries the same consequences if it goes wrong, so they are not reviewed to the same standard. This page tells you which is which before you start, so you can pick the level of pressure you want.</p>
+            <div class="feature-grid" style="text-align: left;">
+                <div class="feature-card">
+                    <span class="tier-label high">Serious</span>
+                    <h3>telcom and NexShell</h3>
+                    <p>Foundational code that other things depend on, and in telcom's case it governs real network equipment. Mistakes here break things further down the line, so it is reviewed closely and the reasoning behind a change has to be clear. It is still serious work, but there is room to iterate.</p>
+                    <div class="tier-projects"><a href="https://github.com/XPDevs/telcom">XPDevs/telcom</a><a href="https://github.com/XPDevs/NexShell">XPDevs/NexShell</a></div>
+                </div>
+                <div class="feature-card">
+                    <span class="tier-label standard">Standard</span>
+                    <h3>Everything else</h3>
+                    <p>Normal open source expectations. A focused change that does what it says, that you have actually run and tested, with a commit message and a pull request description explaining why you made it. Feedback will be honest and it will sometimes ask you to reshape the change, but a good first contribution is genuinely easy to get merged here.</p>
+                    <div class="tier-projects"><a href="#open-projects">All other repositories</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="more-on-github">
+        <div class="container">
+            <div class="more-github-card">
+                <h3>More on GitHub</h3>
+                <p>The repositories above are the ones that are actively worked on and reviewed. The XPDevs GitHub profile also holds older, archived, forked, and experimental repositories. They are not listed here because nothing is being reviewed in them, and a contribution would sit unanswered. If you want to work on one of those anyway, open an issue on it first and say what you have in mind, so nobody wastes your time.</p>
+                <div class="contact-actions">
+                    <a class="btn" href="https://github.com/XPDevs?tab=repositories">View every XPDevs repository</a>
+                    <a class="btn btn-secondary" href="https://github.com/XPDevs?tab=repositories&q=is%3Aissue+is%3Aopen">Open issues across all repositories</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contributor-faq">
+        <div class="container" style="text-align: center;">
+            <h2>Frequently asked questions</h2>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--text-muted); line-height: 1.7;">Answers to the questions people ask most often about contributing to XPDevs.</p>
+            <div class="faq-list" style="text-align: left;">
+                <details class="faq-item">
+                    <summary>Can I use AI to write my code?</summary>
+                    <div class="faq-answer">Preferably not. If you do use it, you are still the person sending the code, so you must be certain the result is actually compatible with what the project is and how it is built, and that you have checked every line of it yourself before sending. Nothing goes in that has not been read, run, and verified. All contributed code must be checked to make sure it is safe, reliable, and does not break anything that already worked. If you cannot explain how a piece of code works, or you have not tested it, it is not ready to send, no matter how it was produced. Unchecked generated code that silently breaks a build, corrupts data, or puts user data at risk is worse than sending nothing at all.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Will I be credited for my contribution?</summary>
+                    <div class="faq-answer">Yes. Anything that gets merged is credited in that project's documentation, most often in a contributors section in the README file, and in the relevant docs where your change actually matters. It covers documentation, tests, bug reports, and translations as well as code, and you can be listed under a different name from your GitHub username if you prefer.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Do I need a CV or a resume?</summary>
+                    <div class="faq-answer">No. There is no application, no CV, and no selection process. Your commits, issues, and pull requests on the repository already say everything relevant. If you want to introduce yourself, link something you have built.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Do I need previous experience?</summary>
+                    <div class="faq-answer">No. Plenty of useful contributions are a fixed typo, a clearer README, a new example, or a bug report. If you have never written code before, start with documentation or testing and use that to learn the projects at your own pace.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Who is behind XPDevs?</summary>
+                    <div class="faq-answer">One person, James Turner, working from the United Kingdom. That means review of a pull request may take a little while, and it also means a well described contribution gets taken seriously quickly.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Do I need permission before opening a pull request?</summary>
+                    <div class="faq-answer">No. Fork the repository and open a pull request whenever you want. For anything larger than a bug fix, opening an issue first is a good idea so you do not spend a weekend on a change that will not fit.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>What if my change gets rejected?</summary>
+                    <div class="faq-answer">That happens, and it is usually about direction rather than quality. Ask why, and ask what would make it fit. Plenty of contributors have had a first patch declined and then gone on to have their second merged.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>What should I put in a commit message?</summary>
+                    <div class="faq-answer">A short summary of what changed, then why you changed it. Future readers, including you, will be grateful. Keep unrelated changes in separate commits so they are easy to review.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>What should I check before opening a pull request?</summary>
+                    <div class="faq-answer">That the project still builds, that the code has been read line by line, that you have run whatever tests exist, and that you have tested the change yourself on real hardware where it applies. If you cannot say honestly that you did all four, do not send it yet.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Why are only some repositories listed?</summary>
+                    <div class="faq-answer">The listed ones are actively worked on and reviewed. The rest are archived, forked, or experimental, so a contribution there would go unanswered. Open an issue on one of them first if you still want to, and it can be picked up again.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Is there any age, location, or nationality requirement?</summary>
+                    <div class="faq-answer">None. Anyone who can reach GitHub can contribute, wherever they are. The only rule is to be decent to each other in issues and reviews.</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contributor-contact">
+        <div class="container">
+            <div class="contribute-contact-card">
+                <h3>Get in touch</h3>
+                <p>Questions about a repository, an idea for a change, or a pull request you are unsure about can be sent to xpdevsclient@gmail.com, or raised as an issue on the repository itself, which is usually faster.</p>
+                <div class="contact-actions">
+                    <a class="btn" href="mailto:xpdevsclient@gmail.com?subject=Contributing%20to%20XPDevs">Email XPDevs</a>
+                    <a class="btn btn-secondary" href="https://github.com/XPDevs?tab=repositories">Browse all repositories</a>
+                    <a class="btn btn-secondary" href="/community/feedback/">Send product feedback</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a class="topbar-brand" href="/">
+            <img src="/assets/images/logo/XPDevs.png" alt="" width="44" height="44">
+            <span>XPDevs</span>
+          </a>
+          <p>We build practical software for people who value clear tools and honest limits. DoorsOS, Gateway, Genesis AI and WebForge are made in the United Kingdom.</p>
+          <div class="footer-social">
+            <a class="icon-btn" href="https://www.youtube.com/@XPDevs" aria-label="XPDevs on YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a class="icon-btn" href="https://www.instagram.com/xpdevs_official/" aria-label="XPDevs on Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Projects</h4>
+          <ul>
+            <li><a href="/products/Doors/">DoorsOS</a></li>
+            <li><a href="/products/Gateway/">Gateway Search</a></li>
+            <li><a href="/products/AI/">Genesis AI</a></li>
+            <li><a href="/products/WebForge/">WebForge</a></li>
+            <li><a href="/products/OFL/">Open Fast Lookup</a></li>
+            <li><a href="https://xpdevs.github.io/CastOS/">CastOS</a></li>
+            <li><a href="https://github.com/XPDevs/XPDevs-Music">XPDevs Music</a></li>
+            <li><a href="https://xpdevs.github.io/XPDevs-Video/">XPDevs Video</a></li>
+            <li><a href="/#more-projects">More projects</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/download/OS-downloader/">Downloads</a></li>
+            <li><a href="/docs/kernel/">Kernel</a></li>
+            <li><a href="/community/beta/">Beta program</a></li>
+            <li><a href="/community/contribute/">Contribute</a></li>
+            <li><a href="/docs/ErrorCodes/">Error reference</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="/community/feedback/">Feedback</a></li>
+            <li><a href="mailto:xpdevs.github.io.com@gmail.com">Email support</a></li>
+            <li><a href="https://github.com/XPDevs">GitHub</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/legal/notice/">Legal notice</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 XPDevs. All rights reserved.</span>
+        <div class="legal-links">
+          <a href="/legal/terms/">Terms</a>
+          <a href="/legal/privacy/">Privacy</a>
+          <a href="/legal/rules/">Rules</a>
+          <a href="/sitemap.xml">Site map</a>
+        </div>
+        <span>Based in the United Kingdom</span>
+      </div>
+    </div>
+  </footer>
+
+<div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-content project-modal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+        <button class="btn-icon project-modal-close" id="closeProjectModal" type="button" aria-label="Close project details">&times;</button>
+        <div id="projectModalContent"></div>
+    </div>
+</div>
+
+<script src="/assets/js/scripts.js"></script>
+<script>
+    (() => {
+        const projects = {
+            website: {
+                title: 'XPDevs Website',
+                repo: 'XPDevs/xpdevs.github.io',
+                url: 'https://github.com/XPDevs/xpdevs.github.io',
+                language: 'HTML, CSS, JavaScript',
+                level: 'Easiest place to start',
+                summary: 'The official XPDevs website, built as a static site with shared CSS and a small amount of JavaScript.',
+                ideas: [
+                    'Fix accessibility problems, missing alt text, and keyboard traps.',
+                    'Improve mobile layout and page loading speed.',
+                    'Add or correct pages, such as the error code reference.',
+                    'Tighten the wording and keep the tone consistent across pages.'
+                ],
+                gettingStarted: [
+                    'Open a page in your browser, then view the source and find the part you want to change.',
+                    'Change one thing, check it in the browser at different screen sizes, and open a pull request.',
+                    'This is a good first repository because a change is visible immediately.'
+                ]
+            },
+            gateway: {
+                title: 'gateway',
+                repo: 'XPDevs/gateway',
+                url: 'https://github.com/XPDevs/gateway',
+                language: 'JavaScript',
+                level: 'Comfortable, self contained',
+                summary: 'A search engine built from scratch, with no third party search service sitting behind it.',
+                ideas: [
+                    'Improve indexing speed and ranking quality.',
+                    'Support more file formats and content types.',
+                    'Add a test suite and benchmarks so changes can be measured rather than guessed at.',
+                    'Write documentation explaining how ranking currently works.'
+                ],
+                gettingStarted: [
+                    'The repository is small enough to read in one sitting, so start by reading all of it.',
+                    'Pick a goal you can measure, such as indexing time for a large set of files.',
+                    'Add a benchmark with your change so the improvement is visible.'
+                ]
+            },
+            webforge: {
+                title: 'WebForge',
+                repo: 'XPDevs/WebForge',
+                url: 'https://github.com/XPDevs/WebForge',
+                language: 'HTML, CSS, JavaScript',
+                level: 'Easy first change, nothing to install',
+                summary: 'A manual visual website builder that runs entirely in your browser, with no account and no backend. Projects are saved in your browser and exported as plain HTML, CSS and JavaScript.',
+                ideas: [
+                    'Add new blocks and starter templates, or improve the existing template store.',
+                    'Improve drag and drop, layers and the style inspector.',
+                    'Make the editor easier to use with a keyboard and a screen reader.',
+                    'Write documentation and examples for exports and project files.'
+                ],
+                gettingStarted: [
+                    'Open the live version in a browser, there is nothing to install.',
+                    'Read the README, it explains how pages, projects and exports are stored.',
+                    'Pick one small editor feature or template change and open a pull request with a screenshot.'
+                ]
+            },
+            ofl: {
+                title: 'OFL',
+                repo: 'XPDevs/OFL',
+                url: 'https://github.com/XPDevs/OFL',
+                language: 'JavaScript, specification',
+                level: 'Comfortable, writing helps most',
+                summary: 'A new fast search standard for databases, proposed as an open specification that anyone is free to implement.',
+                ideas: [
+                    'Write specification sections precisely enough that a second implementation would match.',
+                    'Build or improve the reference implementation.',
+                    'Define error handling and edge cases, which are usually the vague part of a standard.',
+                    'Add test vectors so implementers can check their work.'
+                ],
+                gettingStarted: [
+                    'Read the existing specification and find the section that is least clear.',
+                    'Open an issue proposing a rewrite of that one section.',
+                    'Written design work here is genuinely as valuable as code.'
+                ]
+            },
+            castos: {
+                title: 'CastOS',
+                repo: 'XPDevs/CastOS',
+                url: 'https://github.com/XPDevs/CastOS',
+                language: 'C',
+                level: 'Comfortable, networking helps',
+                summary: 'A free, open-source alternative to Chromecast that streams media to a screen on your local network.',
+                ideas: [
+                    'Improve device discovery and connection reliability on different networks.',
+                    'Improve playback handling and error messages when a device refuses a connection.',
+                    'Test with more screens, phones and media files and report what works.',
+                    'Write setup guides for common routers and devices.'
+                ],
+                gettingStarted: [
+                    'Read the README to see which devices and formats are supported.',
+                    'Test it on hardware you own and report exactly what works and what fails.',
+                    'Open an issue with your device details before changing how discovery works.'
+                ]
+            },
+            'xpdevs-video': {
+                title: 'XPDevs Video',
+                repo: 'XPDevs/XPDevs-Video',
+                url: 'https://github.com/XPDevs/XPDevs-Video',
+                language: 'JavaScript',
+                level: 'Easy first change, static site',
+                summary: 'A static, no-account front end for the Internet Archive film and audio collections, with no backend and no login.',
+                ideas: [
+                    'Improve browsing, search and filters for films and audio.',
+                    'Make the player and layout work better on phones and small screens.',
+                    'Improve accessibility and keyboard support.',
+                    'Fix bugs when a collection is empty or a file fails to load.'
+                ],
+                gettingStarted: [
+                    'Open the live site and read the repository README.',
+                    'Everything is plain HTML, CSS and JavaScript, so changes show up in the browser.',
+                    'Pick one small layout or playback fix and open a pull request.'
+                ]
+            },
+            'xpdevs-music': {
+                title: 'XPDevs Music',
+                repo: 'XPDevs/XPDevs-Music',
+                url: 'https://github.com/XPDevs/XPDevs-Music',
+                language: 'Kotlin',
+                level: 'Comfortable, Android helpful',
+                summary: 'A free Android player for the Internet Archive, released under the GPL-3.0 licence.',
+                ideas: [
+                    'Improve playback controls, the queue and background audio.',
+                    'Improve search and browsing of Internet Archive collections.',
+                    'Fix crashes and layout problems on different Android versions.',
+                    'Improve accessibility labels for screen readers.'
+                ],
+                gettingStarted: [
+                    'Build the app in Android Studio using the README instructions.',
+                    'Test on a real phone or an emulator, since audio behaves differently on each.',
+                    'Open an issue with your Android version before a large change.'
+                ]
+            },
+            'xpdevs-networkos': {
+                title: 'XPDevs NetworkOS',
+                repo: 'XPDevs/xpdevs-networkos',
+                url: 'https://github.com/XPDevs/xpdevs-networkos',
+                language: 'Python',
+                level: 'Comfortable, networking helps',
+                summary: 'Turns a Raspberry Pi 3 B into a Wi-Fi router with network-wide Pi-hole ad blocking and an administration dashboard.',
+                ideas: [
+                    'Improve the setup flow so a new router is easier to bring up.',
+                    'Add or improve dashboard pages for devices, traffic and block lists.',
+                    'Fix problems with Wi-Fi configuration and DHCP.',
+                    'Write troubleshooting guides for common router and DNS problems.'
+                ],
+                gettingStarted: [
+                    'Read the README carefully, it lists the hardware you need.',
+                    'A Raspberry Pi 3 B is needed for a full test, but documentation fixes need no hardware.',
+                    'Open an issue with your hardware details before changing network setup scripts.'
+                ]
+            },
+            fossdive: {
+                title: 'FossDive',
+                repo: 'XPDevs/FossDive',
+                url: 'https://github.com/XPDevs/FossDive',
+                language: 'C',
+                level: 'Comfortable, Linux desktop work',
+                summary: 'A free, open-source Linux desktop control tool covering screenshots, mouse, keyboard and window control, with an on-screen agent cursor and a JSON session protocol.',
+                ideas: [
+                    'Test screenshots, mouse and keyboard control on more desktops and window managers.',
+                    'Improve the JSON session protocol and its documentation.',
+                    'Fix window control edge cases with multiple monitors.',
+                    'Add examples showing how to script a session.'
+                ],
+                gettingStarted: [
+                    'Read the README to see which desktop sessions are supported.',
+                    'Try one action on your own desktop and report the exact result.',
+                    'Open an issue before changing the session protocol so the format stays compatible.'
+                ]
+            },
+            'ntfy-phone': {
+                title: 'ntfy-phone',
+                repo: 'XPDevs/ntfy-phone',
+                url: 'https://github.com/XPDevs/ntfy-phone',
+                language: 'Kotlin',
+                level: 'Comfortable, Android helpful',
+                summary: 'An Android app that turns a private ntfy.sh topic into an incoming phone call.',
+                ideas: [
+                    'Improve call handling on different Android versions and phone makers.',
+                    'Make the ntfy topic setup clearer in the app.',
+                    'Fix problems with background delivery and notifications.',
+                    'Improve error messages when a topic cannot be reached.'
+                ],
+                gettingStarted: [
+                    'Read the README, it explains how to set up a private ntfy topic.',
+                    'Build and install the app on a test phone or emulator.',
+                    'Include your Android version and phone model in any bug report.'
+                ]
+            },
+            telcom: {
+                title: 'telcom',
+                repo: 'XPDevs/telcom',
+                url: 'https://github.com/XPDevs/telcom',
+                language: 'C',
+                level: 'Ambitious, real systems work',
+                summary: 'An open source framework for managing packet queues and latency on access network equipment.',
+                strictness: {
+                    tier: 'high',
+                    label: 'Serious project',
+                    text: 'This code governs real network equipment, so it is reviewed closely and mistakes here break things further down the line. A change has to come with clear reasoning about why it is correct for packet queues and latency. It is serious work, but there is room to iterate.'
+                },
+                ideas: [
+                    'Improve queue management and scheduling behaviour.',
+                    'Refine latency measurement and reporting.',
+                    'Reduce memory use so it runs comfortably on constrained equipment.',
+                    'Write worked examples showing how to integrate it into a real network setup.'
+                ],
+                gettingStarted: [
+                    'Read the code and headers to understand the public interface before changing anything.',
+                    'Look for existing tests or examples to extend rather than starting from scratch.',
+                    'Open an issue describing your hardware and use case so a change can be targeted.'
+                ]
+            },
+            retroboot: {
+                title: 'RetroBoot',
+                repo: 'XPDevs/RetroBoot',
+                url: 'https://github.com/XPDevs/RetroBoot',
+                language: 'C',
+                level: 'Ambitious, hardware involved',
+                summary: 'A lightweight UEFI compatibility layer that lets legacy BIOS based operating systems boot on modern hardware, with no changes to the operating system itself.',
+                ideas: [
+                    'Test compatibility with more operating systems and report exactly which ones work.',
+                    'Improve diagnostics so failures during boot are easier to understand.',
+                    'Review the C code for correctness and portability problems.',
+                    'Extend the documentation so the project is usable by more people.'
+                ],
+                gettingStarted: [
+                    'Read the README carefully, it explains how the compatibility layer works.',
+                    'Testing needs real hardware, so documentation and testing contributions are the easiest way in.',
+                    'Always report what hardware you tested on and what the result was.'
+                ]
+            },
+            nexshell: {
+                title: 'NexShell',
+                repo: 'XPDevs/NexShell',
+                url: 'https://github.com/XPDevs/NexShell',
+                language: 'C',
+                level: 'Ambitious, foundational code',
+                summary: 'The NexShell source code, the low level environment the other XPDevs systems are built on.',
+                ideas: [
+                    'Build and fix features against a real terminal with real input and output.',
+                    'Improve the parts of the code that are hardest to follow and document them properly.',
+                    'Add small self contained programs that use the shell in new ways.',
+                    'Document behaviour that is currently only discoverable by reading the source.'
+                ],
+                gettingStarted: [
+                    'Read the source through once, even if most of it does not make sense yet.',
+                    'Pick one file that looks approachable and make a small change to it.',
+                    'Because this is foundational code, test carefully on real hardware before opening a pull request.'
+                ]
+            },
+            'doorsos-server': {
+                title: 'DoorsOS Server',
+                repo: 'XPDevs/DoorsOS-Server',
+                url: 'https://github.com/XPDevs/DoorsOS-Server',
+                language: 'HTML, CSS, JavaScript',
+                level: 'Comfortable for web developers',
+                summary: 'The DoorsOS Server operating system, running as a full desktop interface in the browser.',
+                ideas: [
+                    'Build a new application for the desktop, such as a file manager, editor, or media tool.',
+                    'Fix window dragging, resizing, and stacking behaviour that feels wrong.',
+                    'Improve accessibility, especially keyboard navigation between OS windows.',
+                    'Add support for more file types and better handling of large files.'
+                ],
+                gettingStarted: [
+                    'Open the running version and click around to see what already works.',
+                    'Find the folder that owns the feature you want to change and read it end to end.',
+                    'For anything larger than a bug fix, open an issue so the direction can be agreed first.'
+                ]
+            },
+            auraos: {
+                title: 'AuraOS',
+                repo: 'XPDevs/AuraOS',
+                url: 'https://github.com/XPDevs/AuraOS',
+                language: 'HTML, CSS, JavaScript',
+                level: 'Easy first change',
+                summary: 'The AuraOS interface, a separate desktop design built on the idea that an operating system should feel calm and uncluttered.',
+                ideas: [
+                    'Restyle existing windows, menus, and controls.',
+                    'Add settings for theme, font size, and reduced motion.',
+                    'Make the layout work properly on phones and tablets.',
+                    'Improve contrast and keyboard support throughout.'
+                ],
+                gettingStarted: [
+                    'View the live version linked in the repository description.',
+                    'Choose a single visual element to change, such as colours, spacing, or a font.',
+                    'Include a before and after screenshot in your pull request so the change is easy to review.'
+                ]
+            },
+            'genesis-ai': {
+                title: 'Genesis AI',
+                repo: 'XPDevs/Genesis-AI',
+                url: 'https://github.com/XPDevs/Genesis-AI',
+                language: 'JavaScript and JSON',
+                level: 'Comfortable, nothing to install',
+                summary: 'An experimental browser based AI platform where behaviour is defined in plain JSON, with no model downloads and no server calls for the main chat.',
+                ideas: [
+                    'Add and refine JSON behaviour files, which is the main way the project is extended.',
+                    'Improve the accuracy and explainability of the text and image analysis.',
+                    'Improve accessibility and mobile layout of the chat interface.',
+                    'Add tests for the rule based chat behaviour.'
+                ],
+                gettingStarted: [
+                    'Open it in a browser, the main chat needs no installation at all.',
+                    'Read the README, it explains the reasoning behind the design and a lot of the choices.',
+                    'A contribution that adds one behaviour file plus a test for it is ideal.'
+                ]
+            },
+            'lm-studio-image-search': {
+                title: 'LM Studio Image Search',
+                repo: 'XPDevs/LM-Studio-Image-Search',
+                url: 'https://github.com/XPDevs/LM-Studio-Image-Search',
+                language: 'TypeScript',
+                level: 'Easy first change',
+                summary: 'An MCP server that lets models trained for tool use in LM Studio search the web for images and display them.',
+                ideas: [
+                    'Add new search providers and make the active one configurable.',
+                    'Improve error handling so a failed search explains itself clearly.',
+                    'Add a cache or rate limiting so repeated queries cost less.',
+                    'Write a clear setup guide for people using it for the first time.'
+                ],
+                gettingStarted: [
+                    'Install it and connect it to LM Studio using the README instructions.',
+                    'Run one search, then add one provider or one improvement to the existing flow.',
+                    'This is a small modern TypeScript codebase, which makes it a comfortable first contribution.'
+                ]
+            },
+            'asm-plus': {
+                title: 'ASM plus',
+                repo: 'XPDevs/ASM-plus-',
+                url: 'https://github.com/XPDevs/ASM-plus-',
+                language: 'C',
+                level: 'Comfortable, small clear codebase',
+                summary: 'A compiler that turns a friendlier custom assembly dialect into real x86 assembly, built to make bootloader assembly approachable for beginners.',
+                ideas: [
+                    'Add new instructions to the custom dialect along with their x86 output.',
+                    'Improve the error messages, which matters most for the beginners it is built for.',
+                    'Add examples, especially complete bootloader examples that can actually be run.',
+                    'Fix incorrect output for tricky syntax.'
+                ],
+                gettingStarted: [
+                    'Run it on Linux or WSL using the instructions in the README.',
+                    'Add one instruction end to end, from parsing through to generated assembly.',
+                    'Document anything you had to work out yourself, that is a real contribution.'
+                ]
+            },
+            'xpdevs-studio': {
+                title: 'XPDevs Studio',
+                repo: 'XPDevs/XPDevs-Studio',
+                url: 'https://github.com/XPDevs/XPDevs-Studio',
+                language: 'JavaScript',
+                level: 'Easy first change',
+                summary: 'A small Linux style IDE that runs in the browser. There is very little code to read first, which makes it a good early project.',
+                ideas: [
+                    'Add editor features such as find and replace, line numbers, or undo history.',
+                    'Improve syntax highlighting and add support for more languages.',
+                    'Build a command palette or a run panel.',
+                    'Fix layout and keyboard handling problems inside the editor.'
+                ],
+                gettingStarted: [
+                    'Open it in a browser and try the editor to see what already works.',
+                    'Pick one small editor feature and add it, there is very little code to read first.',
+                    'Good first commits here are small, self contained, and easy to review.'
+                ]
+            },
+            js2py: {
+                title: 'JS2PY',
+                repo: 'XPDevs/JS2PY',
+                url: 'https://github.com/XPDevs/JS2PY',
+                language: 'JavaScript, HTML',
+                level: 'Easy first change',
+                summary: 'A program that converts JavaScript into Python, so scripts can move between the two languages without being rewritten by hand.',
+                ideas: [
+                    'Handle more syntax cases correctly, especially modern JavaScript syntax.',
+                    'Improve the interface so it is clearer to use.',
+                    'Add tests for edge cases that currently fail quietly.',
+                    'Make errors say which part of the input could not be converted.'
+                ],
+                gettingStarted: [
+                    'The tool is small enough to understand in an afternoon.',
+                    'Find a case where the output is wrong or confusing, and open an issue with the example.',
+                    'A fix with a clear before and after example is very easy to review.'
+                ]
+            },
+            hostly: {
+                title: 'Hostly',
+                repo: 'XPDevs/Hostly',
+                url: 'https://github.com/XPDevs/Hostly',
+                language: 'HTML, CSS, JavaScript',
+                level: 'Comfortable, infrastructure focused',
+                summary: 'A free website hosting project, built so anyone can put a site online without a hosting subscription.',
+                ideas: [
+                    'Make the upload and deployment flow more reliable.',
+                    'Improve error reporting so failures are easier to diagnose.',
+                    'Add security improvements, since this handles real sites and real files.',
+                    'Write a clear guide for people hosting their first site with it.'
+                ],
+                gettingStarted: [
+                    'Read how deployment currently works before changing it.',
+                    'Open an issue describing the hosting setup you want to test against.',
+                    'Anything touching file uploads needs careful review for safety before it is deployed.'
+                ]
+            }
+        };
+
+        const cards = Array.from(document.querySelectorAll('.project-card'));
+        const searchInput = document.getElementById('projectSearch');
+        const categoryFilter = document.getElementById('categoryFilter');
+        const levelFilter = document.getElementById('levelFilter');
+        const clearProjects = document.getElementById('clearProjects');
+        const projectsStatus = document.getElementById('projectsStatus');
+        const noProjects = document.getElementById('noProjects');
+        const noProjectsReason = document.getElementById('noProjectsReason');
+        const projectModal = document.getElementById('projectModal');
+        const projectModalContent = document.getElementById('projectModalContent');
+        const closeProjectModal = document.getElementById('closeProjectModal');
+        let lastFocusedElement = null;
+
+        const normalize = value => String(value || '').trim().toLowerCase();
+
+        function activeFilters() {
+            const filters = [];
+            if (categoryFilter.value !== 'all') filters.push(categoryFilter.value);
+            if (levelFilter.value !== 'all') filters.push(levelFilter.value);
+            const search = searchInput.value.trim();
+            if (search) filters.push(`the search "${search}"`);
+            return filters;
+        }
+
+        function filterProjects() {
+            const search = normalize(searchInput.value);
+            const category = normalize(categoryFilter.value);
+            const level = normalize(levelFilter.value);
+            let count = 0;
+
+            cards.forEach(card => {
+                const matchesSearch = !search || normalize(card.textContent).includes(search);
+                const matchesCategory = category === 'all' || normalize(card.dataset.category) === category;
+                const matchesLevel = level === 'all' || normalize(card.dataset.level) === level;
+                const visible = matchesSearch && matchesCategory && matchesLevel;
+                card.hidden = !visible;
+                if (visible) count += 1;
+            });
+
+            const filters = activeFilters();
+            const noun = count === 1 ? 'repository' : 'repositories';
+            projectsStatus.textContent = filters.length
+                ? `Showing ${count} ${noun}. Filtered by ${filters.join(' and ')}.`
+                : `Showing ${count} ${noun}.`;
+
+            noProjectsReason.textContent = filters.length
+                ? `Nothing here matches ${filters.join(' and ')}. Those filters are still applied, so clear one to widen the results.`
+                : 'There are no repositories to show.';
+
+            noProjects.classList.toggle('show', count === 0);
+            clearProjects.classList.toggle('has-filters', filters.length > 0);
+        }
+
+        searchInput.addEventListener('input', filterProjects);
+        categoryFilter.addEventListener('change', filterProjects);
+        levelFilter.addEventListener('change', filterProjects);
+        clearProjects.addEventListener('click', () => {
+            searchInput.value = '';
+            categoryFilter.value = 'all';
+            levelFilter.value = 'all';
+            filterProjects();
+            searchInput.focus();
+        });
+
+        document.getElementById('noProjectsClear').addEventListener('click', () => {
+            searchInput.value = '';
+            categoryFilter.value = 'all';
+            levelFilter.value = 'all';
+            filterProjects();
+        });
+
+        function openModal(element) {
+            lastFocusedElement = document.activeElement;
+            element.classList.add('show');
+            element.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+            closeProjectModal.focus();
+        }
+
+        function hideModal(element) {
+            element.classList.remove('show');
+            element.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+            if (lastFocusedElement) lastFocusedElement.focus();
+        }
+
+        function addListSection(title, items) {
+            const section = document.createElement('section');
+            section.className = 'project-modal-section';
+            const heading = document.createElement('h4');
+            heading.textContent = title;
+            const list = document.createElement('ul');
+            items.forEach(text => {
+                const item = document.createElement('li');
+                item.textContent = text;
+                list.appendChild(item);
+            });
+            section.append(heading, list);
+            projectModalContent.appendChild(section);
+        }
+
+        function addRepoLink(project) {
+            const section = document.createElement('section');
+            section.className = 'project-modal-section';
+            const heading = document.createElement('h4');
+            heading.textContent = 'Repository';
+            const list = document.createElement('ul');
+            const item = document.createElement('li');
+            const link = document.createElement('a');
+            link.href = project.url;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.textContent = `github.com/${project.repo}`;
+            item.appendChild(link);
+            list.appendChild(item);
+            section.append(heading, list);
+            projectModalContent.appendChild(section);
+        }
+
+        function openProject(id) {
+            const project = projects[id];
+            if (!project) return;
+
+            const card = document.querySelector(`.project-card[data-project="${id}"]`);
+            const category = card ? card.dataset.category : 'XPDevs';
+
+            projectModalContent.innerHTML = '';
+            projectModalContent.scrollTop = 0;
+
+            const header = document.createElement('header');
+            header.className = 'project-modal-header';
+            const eyebrow = document.createElement('span');
+            eyebrow.className = 'project-modal-eyebrow';
+            eyebrow.textContent = `${category} · ${project.language}`;
+            const title = document.createElement('h3');
+            title.id = 'projectModalTitle';
+            title.textContent = project.title;
+            const summary = document.createElement('p');
+            summary.textContent = project.summary;
+            const meta = document.createElement('div');
+            meta.className = 'project-modal-meta';
+            const tag = document.createElement('span');
+            tag.textContent = project.repo;
+            meta.appendChild(tag);
+            header.append(eyebrow, title, summary, meta);
+
+            const facts = document.createElement('dl');
+            facts.className = 'project-modal-facts';
+            [
+                ['Category', category],
+                ['Main language', project.language],
+                ['Entry level', project.level],
+                ['Experience needed', project.experience || 'None, help is welcome'],
+                ['Access', 'Public, fork freely'],
+                ['First step', 'Open an issue']
+            ].forEach(([label, value]) => {
+                const fact = document.createElement('div');
+                fact.className = 'project-modal-fact';
+                const term = document.createElement('dt');
+                term.textContent = label;
+                const description = document.createElement('dd');
+                description.textContent = value;
+                fact.append(term, description);
+                facts.appendChild(fact);
+            });
+
+            projectModalContent.append(header, facts);
+
+            if (project.strictness) {
+                const strict = document.createElement('div');
+                strict.className = `project-modal-strict ${project.strictness.tier}`;
+                const strictLabel = document.createElement('strong');
+                strictLabel.textContent = project.strictness.label;
+                const strictText = document.createElement('span');
+                strictText.textContent = project.strictness.text;
+                strict.append(strictLabel, strictText);
+                projectModalContent.appendChild(strict);
+            }
+
+            addListSection('Things you could work on', project.ideas);
+            addListSection('How to get started', project.gettingStarted);
+            addRepoLink(project);
+
+            const context = document.createElement('div');
+            context.className = 'project-modal-context';
+            const contextTitle = document.createElement('strong');
+            contextTitle.textContent = 'No CV, no application, no interview';
+            const contextText = document.createElement('span');
+            contextText.textContent = 'Open the repository, read the code, and start. Make sure anything you send actually fits the project, and that you have checked it works and is safe before opening the pull request.';
+            context.append(contextTitle, contextText);
+            projectModalContent.appendChild(context);
+
+            const actions = document.createElement('div');
+            actions.className = 'project-modal-actions';
+            const note = document.createElement('p');
+            note.textContent = 'Fork the repository, make your change, and open a pull request. Keep it focused and explain why you made it.';
+            const open = document.createElement('a');
+            open.className = 'btn';
+            open.href = project.url;
+            open.target = '_blank';
+            open.rel = 'noopener noreferrer';
+            open.textContent = 'Open on GitHub';
+            actions.append(note, open);
+            projectModalContent.appendChild(actions);
+            openModal(projectModal);
+        }
+
+        document.querySelectorAll('[data-view-project]').forEach(button => {
+            button.addEventListener('click', () => openProject(button.dataset.viewProject));
+        });
+
+        closeProjectModal.addEventListener('click', () => hideModal(projectModal));
+        projectModal.addEventListener('mousedown', event => {
+            if (event.target === projectModal) hideModal(projectModal);
+        });
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && projectModal.classList.contains('show')) hideModal(projectModal);
+        });
+    })();
+</script>
+</body>
+</html>
