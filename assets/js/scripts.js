@@ -26,8 +26,20 @@
     syncThemeButtons();
   }
 
+  // Footer copyright: show the start year through the current year
+  function updateCopyrightYear() {
+    document.querySelectorAll('[data-copyright-start]').forEach(function (el) {
+      var start = parseInt(el.dataset.copyrightStart, 10);
+      if (isNaN(start)) return;
+      var now = new Date().getFullYear();
+      var range = now > start ? start + '\u2013' + now : String(start);
+      el.textContent = el.textContent.replace(/\d{4}(?:[\u2013-]\d{4})?/, range);
+    });
+  }
+
   function initNavigation() {
     initTheme();
+    updateCopyrightYear();
 
     var hamburger = document.getElementById('navToggle') || document.getElementById('hamburger');
     var mobileNav = document.getElementById('mobileNav');
