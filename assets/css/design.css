@@ -494,10 +494,8 @@ code {
 .mobile-nav .drawer-group {
   margin: var(--space-4) 0 var(--space-1);
   padding: 0 var(--space-3);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   color: var(--text-muted);
 }
 .mobile-nav ul { list-style: none; margin: 0; padding: 0; }
@@ -618,15 +616,6 @@ code {
   padding: var(--space-8) var(--space-6) var(--space-4);
   text-align: center;
 }
-.hero-eyebrow,
-.page-hero-eyebrow {
-  margin: 0 0 var(--space-3);
-  color: var(--accent-secondary);
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
 .hero-heading {
   margin: 0 0 var(--space-4);
   font-size: 4rem;
@@ -676,14 +665,6 @@ code {
   text-align: center;
 }
 .section-header.left { margin-left: 0; text-align: left; }
-.section-eyebrow {
-  margin: 0 0 var(--space-2);
-  color: var(--accent-secondary);
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
 .section-header h2 {
   margin: 0 0 var(--space-3);
   font-size: 2.25rem;
@@ -1116,9 +1097,7 @@ code {
   background: var(--surface-sunken);
   color: var(--text-muted);
   font-weight: 600;
-  font-size: 12px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 11px;
 }
 .data-table tr:last-child td { border-bottom: none; }
 .table-scroll { overflow-x: auto; border: 1px solid var(--card-border); border-radius: var(--radius-xl); background: var(--card-bg); }
@@ -1280,10 +1259,8 @@ code {
   display: block;
   margin-bottom: 2px;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 .prose .roadmap strong { display: block; margin-bottom: 2px; }
 .prose .roadmap p { margin: 0; color: var(--text-muted); }
@@ -1518,10 +1495,8 @@ code {
 .footer-links h4 {
   margin: 0 0 var(--space-3);
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 .footer-links ul { list-style: none; margin: 0; padding: 0; }
 .footer-links ul li { margin-bottom: var(--space-2); }
