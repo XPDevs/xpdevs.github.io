@@ -1,5 +1,14 @@
 /* XPDevs shared styles */
 
+/* === Fonts === */
+@font-face { font-family: "XPDevs Sans"; src: url("/assets/font/XPDevsSans-Thin.ttf") format("truetype"); font-weight: 100; font-style: normal; font-display: swap; }
+@font-face { font-family: "XPDevs Sans"; src: url("/assets/font/XPDevsSans-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "XPDevs Sans"; src: url("/assets/font/XPDevsSans-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "XPDevs Sans"; src: url("/assets/font/XPDevsSans-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "XPDevs Sans"; src: url("/assets/font/XPDevsSans-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "XPDevs Sans"; src: url("/assets/font/XPDevsSans-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "XPDevs Sans"; src: url("/assets/font/XPDevsSans-Heavy.ttf") format("truetype"); font-weight: 800; font-style: normal; font-display: swap; }
+
 /* === Tokens: light (default) === */
 :root {
   color-scheme: light;
@@ -87,7 +96,7 @@
   --shadow-overlay: 0 12px 40px rgba(0, 0, 0, 0.35);
   --shadow-overlay-dark: 0 16px 48px rgba(0, 0, 0, 0.65);
 
-  --font: "Inter", "Segoe UI", Roboto, sans-serif;
+  --font: "XPDevs Sans", "Segoe UI", Roboto, sans-serif;
   --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 
   --radius-sm: 6px;
@@ -359,7 +368,6 @@ code {
 .topbar-brand img {
   width: 44px;
   height: 44px;
-  border-radius: var(--radius-md);
   object-fit: contain;
 }
 .topbar-brand span { white-space: nowrap; }
@@ -489,7 +497,7 @@ code {
   color: var(--text);
   text-decoration: none;
 }
-.mobile-nav .drawer-head img { width: 44px; height: 44px; border-radius: var(--radius-md); object-fit: contain; }
+.mobile-nav .drawer-head img { width: 44px; height: 44px; object-fit: contain; }
 .mobile-nav .drawer-head .icon-btn { margin-left: auto; }
 .mobile-nav .drawer-group {
   margin: var(--space-4) 0 var(--space-1);

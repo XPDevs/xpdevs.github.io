@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="XPDevs X mark in a white rounded tile">
+  <rect width="512" height="512" rx="112" fill="#FFFFFF"/>
+  <g transform="translate(256 256) scale(0.9589) translate(-256 -256)">
+    <rect x="222" y="26" width="68" height="190" rx="34" fill="#D9B229" transform="rotate(-45 256 256)"/>
+    <rect x="222" y="26" width="68" height="190" rx="34" fill="#0640BD" transform="rotate(45 256 256)"/>
+    <rect x="222" y="26" width="68" height="190" rx="34" fill="#CD1925" transform="rotate(-135 256 256)"/>
+    <rect x="222" y="26" width="68" height="190" rx="34" fill="#1A1A1A" transform="rotate(135 256 256)"/>
+  </g>
+</svg>
