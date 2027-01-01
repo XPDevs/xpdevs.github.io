@@ -9,7 +9,7 @@
     <link rel="icon" href="/assets/images/logo/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logo/favicon-32x32.png">
     <link rel="apple-touch-icon" href="/assets/images/logo/apple-touch-icon.png">
-    <link rel="stylesheet" href="/assets/css/design.css">
+    <link rel="stylesheet" href="/assets/css/design.css?v=2">
     <style>
         .contribute-intro {
             max-width: 760px;
@@ -380,10 +380,9 @@
         .project-alert strong {
             display: block;
             margin-bottom: var(--space-1);
-            font-size: 11px;
-            font-weight: 800;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
+            color: var(--text-muted);
+            font-size: 10px;
+            font-weight: 700;
         }
 
         .project-alert.critical {
@@ -393,7 +392,7 @@
         }
 
         .project-alert.critical strong {
-            color: var(--warning);
+            color: var(--text-muted);
         }
 
         .project-alert.high {
@@ -403,7 +402,7 @@
         }
 
         .project-alert.high strong {
-            color: var(--text);
+            color: var(--text-muted);
         }
 
         .tier-label {
@@ -411,20 +410,18 @@
             margin-bottom: var(--space-2);
             padding: var(--space-1) var(--space-2);
             border-radius: var(--radius-pill);
-            font-size: 11px;
-            font-weight: 800;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
+            font-size: 10px;
+            font-weight: 700;
         }
 
         .tier-label.critical {
             background: var(--accent-secondary-soft);
-            color: var(--warning);
+            color: var(--text-muted);
         }
 
         .tier-label.high {
             background: var(--surface-sunken);
-            color: var(--text);
+            color: var(--text-muted);
         }
 
         .tier-label.standard {
@@ -479,10 +476,9 @@
         .project-modal-strict strong {
             display: block;
             margin-bottom: var(--space-1);
-            font-size: 11px;
-            font-weight: 800;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
+            color: var(--text-muted);
+            font-size: 10px;
+            font-weight: 700;
         }
 
         .projects-status {
@@ -539,17 +535,15 @@
             align-items: center;
             padding: var(--space-1) var(--space-2);
             border-radius: var(--radius-pill);
-            background: var(--input-bg);
+            background: var(--surface-sunken);
             color: var(--text-muted);
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
+            font-size: 10px;
+            font-weight: 600;
         }
 
         .project-language {
-            background: rgba(26, 115, 232, 0.12);
-            color: var(--link);
+            background: var(--surface-sunken);
+            color: var(--text-muted);
         }
 
         .project-card h3 {
@@ -594,10 +588,8 @@
         .project-facts dt {
             margin: 0 0 var(--space-1);
             color: var(--text-muted);
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
+            font-size: 10px;
+            font-weight: 600;
         }
 
         .project-facts dd {
@@ -699,11 +691,9 @@
         .project-modal-eyebrow {
             display: block;
             margin-bottom: var(--space-2);
-            color: var(--primary);
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
+            color: var(--text-muted);
+            font-size: 10px;
+            font-weight: 600;
         }
 
         .project-modal-header h3 {
@@ -754,10 +744,8 @@
         .project-modal-fact dt {
             margin: 0 0 var(--space-1);
             color: var(--text-muted);
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
+            font-size: 10px;
+            font-weight: 600;
         }
 
         .project-modal-fact dd {
@@ -1043,7 +1031,6 @@
   
   <main id="main">
     <header class="page-hero">
-        <p class="page-hero-eyebrow">Open source</p>
         <h1>Contribute to XPDevs</h1>
         <p>Everything here is public and open to anyone. Pick a repository, open an issue, or send a pull request.</p>
         <p style="margin-top: var(--space-3); font-size: 16px;">No application form. No CV. No interview. No minimum experience. Start with whichever project looks interesting.</p>
@@ -1053,7 +1040,6 @@
         <div class="container">
             <div class="company-profile">
                 <div>
-                    <span class="section-eyebrow">How it works</span>
                     <h2>Pick a repository. Change something. That is the whole process.</h2>
                     <p>XPDevs is a one person open source project run from the United Kingdom. The repositories listed below cover operating systems, low level systems work, compilers, networking frameworks, AI tools, browser apps, media tools, and libraries. Every one of them is public and none of them are locked down, so you do not need permission to work on them. Fork a repository, make it better, and open a pull request. If you are not sure where to start, open an issue and ask, that is genuinely welcome too.</p>
                 </div>
